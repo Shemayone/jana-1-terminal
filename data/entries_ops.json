@@ -1,0 +1,50 @@
+{
+ "entries": {
+  "zrcadlo": {
+   "sec": "ops",
+   "title": "OPERACE ZRCADLO",
+   "lavo": 1,
+   "keys": [
+    "zrcadlo",
+    "operace zrcadlo"
+   ],
+   "body": [
+    "{alert}▌ NEJVYŠŠÍ — POLITBURO / ŘEDITEL DIR-1 / VATUTIN ▐{/}",
+    " Program syntetického dvojníka (zahájeno 2175).",
+    " Skutečný subjekt MG: stažen mimo dohled protivníka.",
+    " Syntetický dvojník: nasazen jako viditelná návnada.",
+    "{dim} Subjekt annexu = čtenář tohoto záznamu.{/}",
+    "{dim} Doporučení: čtenář nesmí být o annexu informován mimo režim.{/}"
+   ],
+   "group": "Operace",
+   "okey": "BELEHRAD-DQA-JHA"
+  },
+  "pol3191op": {
+   "sec": "ops",
+   "title": "Operace POL-3191 · NGOC TRAI",
+   "lavo": 3,
+   "keys": [
+    "pol-3191",
+    "pol3191",
+    "pol 3191",
+    "3191",
+    "ngoc trai",
+    "operace pol-3191"
+   ],
+   "group": "Operace",
+   "okey": "HAVANA-LFU-3D8"
+  },
+  "ozvena": {
+   "sec": "ops",
+   "title": "Operace OZVĚNA (ECHO)",
+   "lavo": 2,
+   "keys": [
+    "ozvena",
+    "echo",
+    "operace ozvena"
+   ],
+   "group": "Operace",
+   "okey": "ALMATY-O5F-QXN"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "entries": {
+  "jiri": {
+   "sec": "per",
+   "title": "MARTÍNEZ-GIAP, Jiří",
+   "lavo": 4,
+   "keys": [
+    "martinez-giap",
+    "giap",
+    "jiri",
+    "jirka",
+    "mg-3191",
+    "mg3191"
+   ],
+   "body": [
+    " Důstojník/operativec ISB · DIR-1 · Sekce A.",
+    " Původ: Morning Glory. Vazby: československé, vietnamské.",
+    " Výcvik: Pervomajsk (CQC, jazyky, technika, AI).",
+    " Linie (2174): NGOC TRAI/POL-3191 · Barcelona · lednový atentát.",
+    " Nadřízený: por. Boris Vatutin (Sekce A).",
+    "{alert} ANNEX «ZRCADLO» ... {chip1} nad vaším oprávněním.{/}",
+    "{dim} Pro přístup k annexu zadejte: ACCESS LAVO-1{/}"
+   ],
+   "group": "PER/ISB",
+   "okey": "LUANDA-MOV-2W5"
+  },
+  "vatutin": {
+   "sec": "per",
+   "title": "VATUTIN, Boris",
+   "lavo": 4,
+   "keys": [
+    "vatutin",
+    "boris",
+    "boris vatutin"
+   ],
+   "body": [
+    " Vedoucí Sekce A, DIR-1.",
+    " Přímý nadřízený a ochranný garant linie agenta MG.",
+    "{dim}Hovorový rejstřík; důvěra v terénní úsudek.{/}"
+   ],
+   "group": "PER/ISB",
+   "okey": "BELEHRAD-9RS-DX0"
+  },
+  "kamila": {
+   "sec": "per",
+   "title": "NAGYOVÁ, Kamila",
+   "lavo": 5,
+   "keys": [
+    "nagyova",
+    "kamila"
+   ],
+   "body": [
+    " Podpůrná důstojnice; chráněný byt, Moskva.",
+    "{alert} POZNÁMKA: subjekt NEMÁ znát operaci Zrcadlo.{/}"
+   ],
+   "group": "PER/ISB",
+   "okey": "KYZYL-CNY-PCX"
+  },
+  "tarchevsky": {
+   "sec": "per",
+   "title": "TARCHEVSKY · ředitel ISB",
+   "lavo": 3,
+   "keys": [
+    "tarchevsky",
+    "reditel isb",
+    "direktor isb"
+   ],
+   "group": "PER/ISB",
+   "okey": "KARLINOV-0R5-NAT"
+  },
+  "nagy": {
+   "sec": "per",
+   "title": "NAGY, Petar Zoltán · ředitel DIR-1",
+   "lavo": 3,
+   "keys": [
+    "nagy",
+    "petar nagy",
+    "zoltan nagy",
+    "reditel dir-1"
+   ],
+   "group": "PER/ISB",
+   "okey": "BAKU-Q6N-OI1"
+  },
+  "ilieva": {
+   "sec": "per",
+   "title": "ILIEVA, Vera · DIR-2",
+   "lavo": 3,
+   "keys": [
+    "ilieva",
+    "vera ilieva",
+    "kontraspionaz",
+    "minder"
+   ],
+   "group": "PER/ISB",
+   "okey": "ULANBATAR-C5A-LPD"
+  },
+  "warner": {
+   "sec": "per",
+   "title": "WARNER, José Hector",
+   "lavo": 3,
+   "keys": [
+    "warner",
+    "jose hector",
+    "cia kontakt",
+    "ua"
+   ],
+   "body": [
+    "{alert}▌ TAJNÉ — cizí zpravodajství ▐{/}",
+    " Důvodné podezření na vazbu na CIA (Spojené Americké státy).",
+    " Kontakt agenta MG; možný pokus o nábor/převrácení.",
+    "{dim}Hodnocení DIR-2 (kontrašpionáž): kontakt ponechán otevřený.{/}"
+   ],
+   "group": "PER/FOREIGN",
+   "okey": "DRESDEN-FAE-SA5"
+  },
+  "kraisorn": {
+   "sec": "per",
+   "title": "SNSS KRAISORN-4",
+   "lavo": 3,
+   "keys": [
+    "kraisorn",
+    "snss kraisorn",
+    "kraisorn-4"
+   ],
+   "body": [
+    "{alert}▌ TAJNÉ — protivník / korporace ▐{/}",
+    " Androidi 4. generace, Siam Nakhon Synthetic Systems.",
+    " Na licencích a know-how Weyland-Yutani.",
+    " Nasazení: H-301, dlouhodobý provoz bez lidí.",
+    "{dim}Otevřené: vědomí? porucha protokolů? krajní poslušnost?{/}"
+   ],
+   "group": "PER/SYN",
+   "okey": "ALMATY-IGS-DA2"
+  }
+ }
+}

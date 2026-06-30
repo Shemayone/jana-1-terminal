@@ -1,0 +1,40 @@
+{
+ "entries": {
+  "maya": {
+   "sec": "his",
+   "title": "REED-VŨ, Maya",
+   "lavo": 6,
+   "keys": [
+    "reed-vu",
+    "maya",
+    "ani krok zpet"
+   ],
+   "body": [
+    " Kulturní činitelka Svazu; veřejně sledovaný profil.",
+    "{dim}Bez bezpečnostních příznaků.{/}"
+   ],
+   "okey": "RIGA-WAD-KG9"
+  },
+  "uisrvznik": {
+   "sec": "his",
+   "title": "Vznik UISR — sjednocení",
+   "lavo": 6,
+   "keys": [
+    "vznik uisr",
+    "sjednoceni",
+    "historie uisr"
+   ],
+   "okey": "MOSKVA-DH3-MMO"
+  },
+  "studvalka": {
+   "sec": "his",
+   "title": "Studená válka UA–3WE",
+   "lavo": 5,
+   "keys": [
+    "studena valka",
+    "ua 3we konflikt"
+   ],
+   "okey": "VARSAVA-404-6BW"
+  }
+ }
+}

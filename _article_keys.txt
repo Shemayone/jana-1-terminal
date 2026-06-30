@@ -1,0 +1,102 @@
+# JANA/1 — KLÍČE SPISŮ (per-článek override) — TAJNÉ, jen pro GM
+
+== AST ==
+  groombridge    GROOMBRIDGE 34                     -> RIGA-48G-LDX
+  h301           H-301 (XENOBIO STANICE)            -> HAVANA-VXJ-E7W
+  pol3191        POL-3191 (NEUTRÁLNÍ)               -> BELEHRAD-KPQ-C71
+  sol            SOLÁRNÍ SOUSTAVA · SOL             -> BELEHRAD-F80-F5X
+== COL ==
+  hochiminh      HO CHI MINH'S PLANET               -> TBILISI-YL9-UW8
+  morningglory   JITŘNÍ SLÁVA · Dělnická republika  -> BELEHRAD-TRQ-YY3
+  novaya         NOVAYA ZEMLYA P.R.                 -> SOFIE-0YW-FUH
+== DOC ==
+  amend14        14. DODATEK — vědomí androidů      -> BELEHRAD-XU5-IV7
+== FOR ==
+  kagero         KAGERŌ / SPARROWHAWK · 3WE torpédo -> NORILSK-GS0-CL3
+  kingfisher     KINGFISHER · 3WE hlídka            -> RIGA-JAE-NOX
+  p3we           Třísvětové impérium (3WE) — obecný -> DRESDEN-ZKW-1JL
+  p3wedoc        3WE — vojenská doktrína            -> DRESDEN-OQU-V4T
+  pua            Spojené Americké státy (UA) — obec -> BAKU-TLK-F2T
+  puacia         CIA · zpravodajství UA             -> ULANBATAR-YJJ-IOV
+== GOV ==
+  minobrany      Ministerstvo obrany — přehled      -> BAKU-IJO-9WG
+  minrozvoj      Ministerstvo rozvoje — přehled     -> PHENJAN-015-YWU
+  minvnitra      Ministerstvo vnitra — přehled      -> NORILSK-3PS-KC8
+  terraform      Program terraformace               -> BELEHRAD-QSH-A3V
+== HIS ==
+  maya           REED-VŨ, Maya                      -> RIGA-WAD-KG9
+  studvalka      Studená válka UA–3WE               -> VARSAVA-404-6BW
+  uisrvznik      Vznik UISR — sjednocení            -> MOSKVA-DH3-MMO
+== MIL ==
+  ciws           Pravidla nasazení · CIWS           -> MAPUTO-AM2-LYZ
+  doctrine       DOKTRÍNA RUDÉ FLOTILY              -> BELEHRAD-0DC-KE5
+== OPS ==
+  ozvena         Operace OZVĚNA (ECHO)              -> ALMATY-O5F-QXN
+  pol3191op      Operace POL-3191 · NGOC TRAI       -> HAVANA-LFU-3D8
+  zrcadlo        OPERACE ZRCADLO                    -> BELEHRAD-DQA-JHA
+== PER ==
+  ilieva         ILIEVA, Vera · DIR-2               -> ULANBATAR-C5A-LPD
+  jiri           MARTÍNEZ-GIAP, Jiří                -> LUANDA-MOV-2W5
+  kamila         NAGYOVÁ, Kamila                    -> KYZYL-CNY-PCX
+  kraisorn       SNSS KRAISORN-4                    -> ALMATY-IGS-DA2
+  nagy           NAGY, Petar Zoltán · ředitel DIR-1 -> BAKU-Q6N-OI1
+  tarchevsky     TARCHEVSKY · ředitel ISB           -> KARLINOV-0R5-NAT
+  vatutin        VATUTIN, Boris                     -> BELEHRAD-9RS-DX0
+  warner         WARNER, José Hector                -> DRESDEN-FAE-SA5
+== REG ==
+  isborg         Direktoráty a sekce ISB            -> RIGA-BTQ-NCC
+  prepisisb      Přepis — jednání ISB / DIR-1       -> PRAHA-IW6-5UM
+  vyhlaska271    Vyhláška 27-1/2166 — ukládání rela -> TBILISI-QAO-A01
+== TECH ==
+  burza          SK-21/b BURZA · eskorta            -> ULANBATAR-PPN-ZIA
+  emek           TR-23 EMEK · zásobovací            -> HANOJ-RKH-GMW
+  en             ÉN · kurýr ISB                     -> DRESDEN-Z8Q-U2I
+  joe            SEEGSON · «Working Joe»            -> HANOJ-6BH-EN3
+  lasery         Laserové systémy — generace 1–4    -> BAKU-6M7-G16
+  mapinduzi      RK-30 MAPINDUZI · raketový křižník -> DRESDEN-YO0-EKT
+  molot          DK-4 MOLOT · torpédový člun        -> PRAHA-5FG-F37
+  munice         Katalog raketové výzbroje          -> HANOJ-EDO-CN2
+  wy             WEYLAND-YUTANI · syntetici         -> NORILSK-EO7-XA8
+== XEN ==
+  exo_chem       XEN/EXO/CHEM                       -> MOSKVA-38M-KPI
+  exo_metab      XEN/EXO/METAB                      -> MOSKVA-61A-M9S
+  exo_taxon      XEN/EXO/TAXON                      -> MOSKVA-VH5-6B2
+  h301bio        XEB-B/MIN/CHE/HZ2/2174-001         -> HANOJ-LPM-S28
+  hazard         PROTOKOL XENO-RIZIKA               -> KYZYL-H9J-KLP
+  xeb_bio_b9     XEB/BIO/B9                         -> LUANDA-XH1-0M5
+  xeb_bio_dna    XEB/BIO/DNA                        -> SOFIE-32G-KL0
+  xeb_bio_dna_i  XEB/BIO/DNA-I                      -> BELEHRAD-0HG-4QF
+  xeb_bio_lip    XEB/BIO/LIP                        -> HAVANA-9WW-920
+  xeb_bio_min    XEB/BIO/MIN                        -> SOFIE-7DE-S85
+  xeb_bio_nna    XEB/BIO/NNA                        -> PRAHA-5TI-8MH
+  xeb_bio_pro    XEB/BIO/PRO                        -> RIGA-AVI-H0J
+  xeb_bio_sil    XEB/BIO/SIL                        -> HAVANA-WW9-ND6
+  xeb_bio_xna    XEB/BIO/XNA                        -> HANOJ-9MN-DJU
+  xeb_cls_0      XEB-0                              -> LUANDA-CW0-VMJ
+  xeb_cls_a      XEB-A                              -> HAVANA-KLP-FNN
+  xeb_cls_b      XEB-B                              -> LUANDA-B5A-U1F
+  xeb_cls_c      XEB-C                              -> BELEHRAD-FFB-M6Z
+  xeb_cls_d      XEB-D                              -> LUANDA-SKO-9KV
+  xeb_cls_e      XEB-E                              -> RIGA-2NN-K3F
+  xeb_cls_f      XEB-F                              -> HAVANA-36D-WEH
+  xeb_cls_g      XEB-G                              -> SOFIE-RTB-SEB
+  xeb_cls_h      XEB-H                              -> MOSKVA-NN3-BHK
+  xeb_cls_x      XEB-X                              -> BAKU-XKH-UF0
+  xeb_historie   XEN/HISTORIE                       -> BAKU-86B-1G0
+  xeb_hz_0       HZ0                                -> PRAHA-V5K-ANH
+  xeb_hz_1       HZ1                                -> TBILISI-WGL-P5L
+  xeb_hz_2       HZ2                                -> LUANDA-QYZ-NZ2
+  xeb_hz_3       HZ3                                -> RIGA-MR6-848
+  xeb_hz_4       HZ4                                -> MOSKVA-EKO-01G
+  xeb_hz_5       HZ5                                -> SOFIE-JKV-89R
+  xeb_met_che    XEB/MET/CHE                        -> LUANDA-O2P-GUL
+  xeb_met_het    XEB/MET/HET                        -> KYZYL-Q11-RBM
+  xeb_met_mix    XEB/MET/MIX                        -> HAVANA-9RZ-YF0
+  xeb_met_par    XEB/MET/PAR                        -> HANOJ-FXW-MEO
+  xeb_met_pho    XEB/MET/PHO                        -> RIGA-D8F-AOS
+  xeb_met_rad    XEB/MET/RAD                        -> RIGA-V7F-Q07
+  xeb_met_sap    XEB/MET/SAP                        -> BAKU-83H-4K8
+  xeb_met_unk    XEB/MET/UNK                        -> HANOJ-KZ8-X8B
+  xeb_prehled    XEB                                -> SOFIE-KO4-4NW
+  xx121          XEB-F/B9/PAR/HZ5/2122-001          -> BELEHRAD-K11-SE2
+x001  X-001 — USAZENINOVÝ LIŠEJNÍK  XEB-E/MIN/CHE/HZ1/2087-001  ->  OSLO-T4K-N9R

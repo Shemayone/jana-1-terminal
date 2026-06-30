@@ -1,0 +1,34 @@
+{
+ "entries": {
+  "doctrine": {
+   "sec": "mil",
+   "title": "DOKTRÍNA RUDÉ FLOTILY",
+   "lavo": 6,
+   "keys": [
+    "doktrina",
+    "rude flotily",
+    "ruda flotila",
+    "bojove postupy"
+   ],
+   "body": [
+    " Svaz staví více levnějších vrstev pancíře — hromadná výroba.",
+    " Lasery: Gen-2 v řadě, Gen-3 na nejlepších trupech.",
+    " Proto se doktrína opírá o raketovou saturaci, ne o paprsky."
+   ],
+   "group": "Doktrína",
+   "okey": "BELEHRAD-0DC-KE5"
+  },
+  "ciws": {
+   "sec": "mil",
+   "title": "Pravidla nasazení · CIWS",
+   "lavo": 5,
+   "keys": [
+    "ciws",
+    "blizka obrana",
+    "pravidla nasazeni"
+   ],
+   "group": "Doktrína",
+   "okey": "MAPUTO-AM2-LYZ"
+  }
+ }
+}

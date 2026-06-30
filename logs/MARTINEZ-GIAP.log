@@ -1,0 +1,193 @@
+[2026-06-29 23:45:16] LOGIN    ident="MG-3191" ODMITNUTO   #rRUf_JAK
+[2026-06-29 23:45:16] IDENT    zadan ident "MG-3191"   #FgteHRNP
+[2026-06-29 23:45:16] LOGIN    ident="MG-3191" OK   #FgteHRNP
+[2026-06-29 23:45:16] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #l9QLaFAB
+[2026-06-29 23:45:16] PRIKAZ   REJSTŘÍK   #l9QLaFAB
+[2026-06-29 23:45:16] PRIKAZ   KOSMOGRAFIE   #l9QLaFAB
+[2026-06-29 23:45:16] CLANEK   groombridge -- GROOMBRIDGE 34   #l9QLaFAB
+[2026-06-29 23:45:16] OVERRIDE LAVO-3 ODMITNUT   #l9QLaFAB
+[2026-06-29 23:45:16] OVERRIDE LAVO-3 PRIJAT   #l9QLaFAB
+[2026-06-29 23:45:16] CLANEK   pol3191 -- POL-3191 (NEUTRÁLNÍ)   #l9QLaFAB
+[2026-06-29 23:45:16] RELACE   ukoncena (odhlaseni)   #l9QLaFAB
+[2026-06-29 23:47:18] IDENT    zadan ident "JIRKA"   #xiNir7aS
+[2026-06-29 23:47:18] LOGIN    ident="JIRKA" OK   #xiNir7aS
+[2026-06-29 23:47:18] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #cc7eBJ9k
+[2026-06-29 23:47:18] PRIKAZ   HVĚZDNÁ MAPA   #cc7eBJ9k
+[2026-06-29 23:47:18] CLANEK   sol -- SOLÁRNÍ SOUSTAVA · SOL   #cc7eBJ9k
+[2026-06-29 23:47:18] RELACE   ukoncena (odhlaseni)   #cc7eBJ9k
+[2026-06-30 08:48:21] IDENT    zadan ident "giap"   #tVUBhMA8
+[2026-06-30 08:48:23] LOGIN    ident="giap" OK   #tVUBhMA8
+[2026-06-30 08:48:23] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #OdOZeXxW
+[2026-06-30 08:48:25] PRIKAZ   hvezdna mapa   #OdOZeXxW
+[2026-06-30 07:19:47] LOGIN    ident="MG-3191" OK   #GvNfM0lF
+[2026-06-30 07:19:47] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #pvc7OziI
+[2026-06-30 07:23:42] LOGIN    ident="MG-3191" OK   #Dcr8OUOI
+[2026-06-30 07:23:42] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #3GToC4l8
+[2026-06-30 09:27:28] IDENT    zadan ident "giap"   #SAZcCcNL
+[2026-06-30 09:27:31] LOGIN    ident="giap" OK   #SAZcCcNL
+[2026-06-30 09:27:31] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #DgUl3gQ5
+[2026-06-30 09:28:10] PRIKAZ   mapinduzi   #DgUl3gQ5
+[2026-06-30 09:28:13] PRIKAZ   1   #DgUl3gQ5
+[2026-06-30 09:28:13] CLANEK   mapinduzi -- RK-30 MAPINDUZI · raketový křižník   #DgUl3gQ5
+[2026-06-30 09:42:48] IDENT    zadan ident "giap"   #KogW2dW6
+[2026-06-30 09:42:50] LOGIN    ident="giap" OK   #KogW2dW6
+[2026-06-30 09:42:50] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #5xiY_uDR
+[2026-06-30 09:42:52] PRIKAZ   mapinduzi   #5xiY_uDR
+[2026-06-30 09:42:55] PRIKAZ   1   #5xiY_uDR
+[2026-06-30 09:42:55] CLANEK   mapinduzi -- RK-30 MAPINDUZI · raketový křižník   #5xiY_uDR
+[2026-06-30 09:44:23] PRIKAZ   0   #5xiY_uDR
+[2026-06-30 09:54:09] PRIKAZ   index   #5xiY_uDR
+[2026-06-30 10:01:45] PRIKAZ   8   #5xiY_uDR
+[2026-06-30 10:04:49] PRIKAZ   0   #5xiY_uDR
+[2026-06-30 10:19:43] IDENT    zadan ident "giap"   #k39BEAZC
+[2026-06-30 10:19:47] LOGIN    ident="giap" OK   #k39BEAZC
+[2026-06-30 10:19:47] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #QG66NTP6
+[2026-06-30 10:20:17] PRIKAZ   reg   #QG66NTP6
+[2026-06-30 10:20:39] PRIKAZ   9   #QG66NTP6
+[2026-06-30 10:20:51] PRIKAZ   2   #QG66NTP6
+[2026-06-30 10:21:01] OVERRIDE LAVO-2 ODMITNUT   #QG66NTP6
+[2026-06-30 10:49:07] IDENT    zadan ident "giap"   #TvBnLfuh
+[2026-06-30 10:49:18] LOGIN    ident="giap" OK   #TvBnLfuh
+[2026-06-30 10:49:18] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #PbGzv_O5
+[2026-06-30 10:49:42] PRIKAZ   1   #PbGzv_O5
+[2026-06-30 10:50:00] PRIKAZ   xen   #PbGzv_O5
+[2026-06-30 11:09:41] IDENT    zadan ident "giap"   #Wk9eUV8o
+[2026-06-30 11:09:42] LOGIN    ident="giap" OK   #Wk9eUV8o
+[2026-06-30 11:09:42] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #4Voxc1jE
+[2026-06-30 11:09:43] PRIKAZ   xen   #4Voxc1jE
+[2026-06-30 11:11:51] PRIKAZ   xeb-f/b9   #4Voxc1jE
+[2026-06-30 11:12:24] PRIKAZ   18   #4Voxc1jE
+[2026-06-30 11:12:24] CLANEK   xeb_met_rad -- Metabolismus RAD — využívá záření   #4Voxc1jE
+[2026-06-30 11:12:43] PRIKAZ   0   #4Voxc1jE
+[2026-06-30 11:13:47] PRIKAZ   40   #4Voxc1jE
+[2026-06-30 11:15:01] OVERRIDE LAVO-2 ODMITNUT   #4Voxc1jE
+[2026-06-30 11:15:05] PRIKAZ   30   #4Voxc1jE
+[2026-06-30 11:15:18] PRIKAZ   XEB-F/B9/PAR/HZ5/2122-001   #4Voxc1jE
+[2026-06-30 11:25:27] IDENT    zadan ident "giap"   #T8qtiZGw
+[2026-06-30 11:25:39] LOGIN    ident="giap" OK   #T8qtiZGw
+[2026-06-30 11:25:39] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #hTRloHZ6
+[2026-06-30 11:25:59] PRIKAZ   xen   #hTRloHZ6
+[2026-06-30 11:26:06] PRIKAZ   39   #hTRloHZ6
+[2026-06-30 11:26:08] SPISKLIC xx121 PRIJAT   #hTRloHZ6
+[2026-06-30 11:26:10] CLANEK   xx121 -- ORGANISMUS XX121   #hTRloHZ6
+[2026-06-30 11:27:25] PRIKAZ   XEB-F/B9/PAR/HZ5/2122-001   #hTRloHZ6
+[2026-06-30 11:32:40] IDENT    zadan ident "giap"   #maVW9ASm
+[2026-06-30 11:32:44] LOGIN    ident="giap" OK   #maVW9ASm
+[2026-06-30 11:32:44] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #4CM13s6X
+[2026-06-30 11:33:20] PRIKAZ   xen   #4CM13s6X
+[2026-06-30 11:34:40] PRIKAZ   XEB   #4CM13s6X
+[2026-06-30 11:35:26] PRIKAZ   XEN   #4CM13s6X
+[2026-06-30 11:42:42] IDENT    zadan ident "giap"   #Z90EO35W
+[2026-06-30 11:42:44] LOGIN    ident="giap" OK   #Z90EO35W
+[2026-06-30 11:42:44] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #CUh-3HaZ
+[2026-06-30 11:42:48] PRIKAZ   xen   #CUh-3HaZ
+[2026-06-30 11:45:54] PRIKAZ   hvezdna mapa   #CUh-3HaZ
+[2026-06-30 11:46:01] PRIKAZ   hvezdna mapa   #CUh-3HaZ
+[2026-06-30 11:50:12] PRIKAZ   XEN   #CUh-3HaZ
+[2026-06-30 11:54:21] IDENT    zadan ident "giap"   #HNB_uAZH
+[2026-06-30 11:54:22] LOGIN    ident="giap" OK   #HNB_uAZH
+[2026-06-30 11:54:22] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #Zn5kikx3
+[2026-06-30 11:54:24] PRIKAZ   xen   #Zn5kikx3
+[2026-06-30 11:55:21] PRIKAZ   XEN/EXO/CHEM   #Zn5kikx3
+[2026-06-30 11:55:21] CLANEK   exo_chem -- Země vs. exofauna — informační chemie   #Zn5kikx3
+[2026-06-30 11:55:49] PRIKAZ   XEN/EXO/METAB   #Zn5kikx3
+[2026-06-30 11:55:49] CLANEK   exo_metab -- Země vs. exofauna — metabolické strategie   #Zn5kikx3
+[2026-06-30 12:37:07] PRIKAZ   xen   #Zn5kikx3
+[2026-06-30 12:37:20] PRIKAZ   xeb   #Zn5kikx3
+[2026-06-30 12:38:21] IDENT    zadan ident "giap"   #96xDiFsn
+[2026-06-30 12:38:22] LOGIN    ident="giap" ODMITNUTO   #96xDiFsn
+[2026-06-30 12:38:36] IDENT    zadan ident "giap"   #96xDiFsn
+[2026-06-30 12:38:38] LOGIN    ident="giap" OK   #96xDiFsn
+[2026-06-30 12:38:38] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #vusmgibF
+[2026-06-30 12:38:42] PRIKAZ   xeb   #vusmgibF
+[2026-06-30 12:39:01] PRIKAZ   xeb   #vusmgibF
+[2026-06-30 12:40:34] PRIKAZ   baseline   #vusmgibF
+[2026-06-30 12:40:44] PRIKAZ   xen=historie   #vusmgibF
+[2026-06-30 12:40:44] CLANEK   xeb_historie -- Historie xenobiologie a registru   #vusmgibF
+[2026-06-30 12:44:44] PRIKAZ   é   #vusmgibF
+[2026-06-30 12:44:49] PRIKAZ   xeb   #vusmgibF
+[2026-06-30 13:04:03] IDENT    zadan ident "giap"   #lNa8hagT
+[2026-06-30 13:04:04] LOGIN    ident="giap" ODMITNUTO   #lNa8hagT
+[2026-06-30 13:04:07] IDENT    zadan ident "giap"   #lNa8hagT
+[2026-06-30 13:04:09] LOGIN    ident="giap" OK   #lNa8hagT
+[2026-06-30 13:04:09] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #JYwRNDIZ
+[2026-06-30 13:04:15] PRIKAZ   xen   #JYwRNDIZ
+[2026-06-30 13:04:19] PRIKAZ   xeb   #JYwRNDIZ
+[2026-06-30 13:04:19] CLANEK   xeb_prehled -- XEB — systém klasifikace xenobiologie   #JYwRNDIZ
+[2026-06-30 15:55:22] IDENT    zadan ident "giap"   #NoHLEMMT
+[2026-06-30 15:55:26] LOGIN    ident="giap" OK   #NoHLEMMT
+[2026-06-30 15:55:26] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #htpWpyxq
+[2026-06-30 15:55:28] PRIKAZ   xen   #htpWpyxq
+[2026-06-30 15:55:42] PRIKAZ   xeb   #htpWpyxq
+[2026-06-30 15:55:42] CLANEK   xeb_prehled -- XEB — systém klasifikace xenobiologie   #htpWpyxq
+[2026-06-30 15:58:00] PRIKAZ   +   #htpWpyxq
+[2026-06-30 15:58:03] PRIKAZ   1   #htpWpyxq
+[2026-06-30 15:58:34] PRIKAZ   1   #htpWpyxq
+[2026-06-30 15:59:21] PRIKAZ   1   #htpWpyxq
+[2026-06-30 15:59:50] PRIKAZ   0   #htpWpyxq
+[2026-06-30 16:02:58] PRIKAZ   xeb   #htpWpyxq
+[2026-06-30 16:02:58] CLANEK   xeb_prehled -- XEB — systém klasifikace xenobiologie   #htpWpyxq
+[2026-06-30 16:14:42] PRIKAZ   1   #htpWpyxq
+[2026-06-30 16:14:47] PRIKAZ   1   #htpWpyxq
+[2026-06-30 16:15:14] PRIKAZ   0   #htpWpyxq
+[2026-06-30 19:09:19] IDENT    zadan ident "giap"   #2YerMDpO
+[2026-06-30 19:09:22] LOGIN    ident="giap" OK   #2YerMDpO
+[2026-06-30 19:09:22] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #U9kjk1Hw
+[2026-06-30 19:09:59] PRIKAZ   XEN   #U9kjk1Hw
+[2026-06-30 19:10:57] PRIKAZ   historie   #U9kjk1Hw
+[2026-06-30 19:11:10] PRIKAZ   0   #U9kjk1Hw
+[2026-06-30 19:11:15] PRIKAZ   xen   #U9kjk1Hw
+[2026-06-30 19:11:54] PRIKAZ   XEB-O   #U9kjk1Hw
+[2026-06-30 19:11:54] CLANEK   xeb_prehled -- XEB — systém klasifikace xenobiologie   #U9kjk1Hw
+[2026-06-30 19:13:48] PRIKAZ   XEB/MET/MIX   #U9kjk1Hw
+[2026-06-30 19:13:48] CLANEK   xeb_met_mix -- Metabolismus MIX   #U9kjk1Hw
+[2026-06-30 19:14:34] PRIKAZ   0   #U9kjk1Hw
+[2026-06-30 19:14:50] PRIKAZ   XEN/HZ/INF   #U9kjk1Hw
+[2026-06-30 19:14:50] CLANEK   xeb_hz -- Hazardní třídy a protokol   #U9kjk1Hw
+[2026-06-30 19:15:32] PRIKAZ   1   #U9kjk1Hw
+[2026-06-30 19:16:15] PRIKAZ   XEB-0   #U9kjk1Hw
+[2026-06-30 19:16:15] CLANEK   xeb_cls_0 -- XEB-0 — Neověřená biosignatura   #U9kjk1Hw
+[2026-06-30 19:18:40] PRIKAZ   1   #U9kjk1Hw
+[2026-06-30 19:18:53] PRIKAZ   0   #U9kjk1Hw
+[2026-06-30 19:19:25] PRIKAZ   HISTORIE XENOBIOLOGIE   #U9kjk1Hw
+[2026-06-30 19:19:36] PRIKAZ   2   #U9kjk1Hw
+[2026-06-30 19:19:36] CLANEK   xeb_historie -- Historie xenobiologie a registru   #U9kjk1Hw
+[2026-06-30 19:20:22] PRIKAZ   1   #U9kjk1Hw
+[2026-06-30 19:21:19] PRIKAZ   1   #U9kjk1Hw
+[2026-06-30 20:59:52] IDENT    zadan ident "giap"   #992UdJs-
+[2026-06-30 20:59:54] LOGIN    ident="giap" OK   #992UdJs-
+[2026-06-30 20:59:54] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #XkLPj6Ub
+[2026-06-30 20:59:57] PRIKAZ   xen   #XkLPj6Ub
+[2026-06-30 21:00:10] PRIKAZ   XEB   #XkLPj6Ub
+[2026-06-30 21:00:10] CLANEK   xeb_prehled -- XEB — systém klasifikace xenobiologie   #XkLPj6Ub
+[2026-06-30 21:00:17] PRIKAZ   DNA   #XkLPj6Ub
+[2026-06-30 21:00:17] CLANEK   xeb_bio_dna -- Biochemie DNA   #XkLPj6Ub
+[2026-06-30 21:00:31] PRIKAZ   FOR   #XkLPj6Ub
+[2026-06-30 21:00:36] PRIKAZ   1   #XkLPj6Ub
+[2026-06-30 21:00:38] SPISKLIC kingfisher ODMITNUT   #XkLPj6Ub
+[2026-06-30 21:00:46] PRIKAZ   XEB   #XkLPj6Ub
+[2026-06-30 21:00:46] CLANEK   xeb_prehled -- XEB — systém klasifikace xenobiologie   #XkLPj6Ub
+[2026-06-30 21:01:39] PRIKAZ   1   #XkLPj6Ub
+[2026-06-30 21:20:22] IDENT    zadan ident "mg-3191"   #XkLPj6Ub
+[2026-06-30 21:20:26] LOGIN    ident="mg-3191" OK   #XkLPj6Ub
+[2026-06-30 21:20:26] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #ogDKSKvi
+[2026-06-30 21:21:08] PRIKAZ   Hvezdna mapa   #ogDKSKvi
+[2026-06-30 21:23:06] PRIKAZ   xen   #ogDKSKvi
+[2026-06-30 21:23:54] PRIKAZ   hz3   #ogDKSKvi
+[2026-06-30 21:23:54] CLANEK   xeb_hz_3 -- Hazardní třída HZ3 — karanténní, invazivní   #ogDKSKvi
+[2026-06-30 21:24:33] PRIKAZ   0   #ogDKSKvi
+[2026-06-30 21:24:45] PRIKAZ   historie   #ogDKSKvi
+[2026-06-30 21:24:54] PRIKAZ   his   #ogDKSKvi
+[2026-06-30 21:25:02] PRIKAZ   historie xenobiologie   #ogDKSKvi
+[2026-06-30 21:25:10] PRIKAZ   2   #ogDKSKvi
+[2026-06-30 21:25:10] CLANEK   xeb_historie -- Historie xenobiologie a registru   #ogDKSKvi
+[2026-06-30 21:25:41] PRIKAZ   1   #ogDKSKvi
+[2026-06-30 21:26:27] PRIKAZ   mapinduzi   #ogDKSKvi
+[2026-06-30 21:26:27] CLANEK   mapinduzi -- RK-30 MAPINDUZI · raketový křižník   #ogDKSKvi
+[2026-06-30 21:27:51] PRIKAZ   pol-3191   #ogDKSKvi
+[2026-06-30 21:27:59] PRIKAZ   1   #ogDKSKvi
+[2026-06-30 21:28:08] SPISKLIC pol3191op ODMITNUT   #ogDKSKvi
+[2026-06-30 21:38:55] IDENT    zadan ident "giap"   #ogDKSKvi
+[2026-06-30 21:38:57] LOGIN    ident="giap" OK   #ogDKSKvi
+[2026-06-30 21:38:57] RELACE   zahajena -- por. Jiří MARTÍNEZ-GIAP   #3TEcKDwI
+[2026-06-30 21:39:00] PRIKAZ   xen   #3TEcKDwI

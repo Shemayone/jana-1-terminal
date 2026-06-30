@@ -1,0 +1,88 @@
+{
+ "entries": {
+  "kingfisher": {
+   "sec": "for",
+   "title": "KINGFISHER · 3WE hlídka",
+   "lavo": 3,
+   "keys": [
+    "kingfisher",
+    "hlidka 3we",
+    "3we"
+   ],
+   "body": [
+    "{alert}▌ TAJNÉ — protivník (Trojříše) ▐{/}",
+    " Třída: hlídkové plavidlo Trojříše (3WE).",
+    " Gen-3 lasery; lepší optika než svazové ekvivalenty.",
+    "{dim}Rozvědné hodnocení; data z neutrálních systémů.{/}"
+   ],
+   "group": "FOR/3WE",
+   "okey": "RIGA-JAE-NOX"
+  },
+  "kagero": {
+   "sec": "for",
+   "title": "KAGERŌ / SPARROWHAWK · 3WE torpédoborce",
+   "lavo": 3,
+   "keys": [
+    "kagero",
+    "sparrowhawk",
+    "torpedoborec",
+    "3we"
+   ],
+   "body": [
+    "{alert}▌ TAJNÉ — protivník (Trojříše) ▐{/}",
+    " Třída: torpédoborce Trojříše.",
+    " Kvalita nad kvantitou; exotické pancéřování (Restricted)."
+   ],
+   "group": "FOR/3WE",
+   "okey": "NORILSK-GS0-CL3"
+  },
+  "p3we": {
+   "sec": "for",
+   "title": "Třísvětové impérium (3WE) — obecný přehled",
+   "lavo": 6,
+   "keys": [
+    "3we",
+    "trisvetove imperium",
+    "three world empire"
+   ],
+   "group": "FOR/3WE",
+   "okey": "DRESDEN-ZKW-1JL"
+  },
+  "p3wedoc": {
+   "sec": "for",
+   "title": "3WE — vojenská doktrína",
+   "lavo": 4,
+   "keys": [
+    "3we doktrina",
+    "imperialni flotila",
+    "3we"
+   ],
+   "group": "FOR/3WE",
+   "okey": "DRESDEN-OQU-V4T"
+  },
+  "pua": {
+   "sec": "for",
+   "title": "Spojené Americké státy (UA) — obecný přehled",
+   "lavo": 6,
+   "keys": [
+    "ua",
+    "spojene americke staty",
+    "united americas"
+   ],
+   "group": "FOR/UA",
+   "okey": "BAKU-TLK-F2T"
+  },
+  "puacia": {
+   "sec": "for",
+   "title": "CIA · zpravodajství UA",
+   "lavo": 3,
+   "keys": [
+    "cia",
+    "zpravodajstvi ua",
+    "ua"
+   ],
+   "group": "FOR/UA",
+   "okey": "ULANBATAR-YJJ-IOV"
+  }
+ }
+}

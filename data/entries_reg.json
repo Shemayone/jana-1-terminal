@@ -1,0 +1,44 @@
+{
+ "entries": {
+  "isborg": {
+   "sec": "reg",
+   "title": "Direktoráty a sekce ISB",
+   "lavo": 4,
+   "keys": [
+    "direktorat",
+    "sekce",
+    "organizace isb",
+    "deleni isb",
+    "dir-1",
+    "dir-2"
+   ],
+   "group": "Organizační struktura",
+   "okey": "RIGA-BTQ-NCC"
+  },
+  "vyhlaska271": {
+   "sec": "reg",
+   "title": "Vyhláška 27-1/2166 — ukládání relací",
+   "lavo": 4,
+   "keys": [
+    "vyhlaska 27-1",
+    "27-1/2166",
+    "27-1",
+    "ukladani relaci"
+   ],
+   "group": "Vyhlášky a směrnice",
+   "okey": "TBILISI-QAO-A01"
+  },
+  "prepisisb": {
+   "sec": "reg",
+   "title": "Přepis — jednání ISB / DIR-1",
+   "lavo": 3,
+   "keys": [
+    "prepis",
+    "jednani isb",
+    "zvukovy zaznam"
+   ],
+   "group": "Protokoly a šablony",
+   "okey": "PRAHA-IW6-5UM"
+  }
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "entries": {
+  "mapinduzi": {
+   "sec": "tech",
+   "title": "RK-30 MAPINDUZI · raketový křižník",
+   "lavo": 5,
+   "keys": [
+    "mapinduzi",
+    "rk-30",
+    "rk30",
+    "raketovy kriznik"
+   ],
+   "group": "TECH/SHIP",
+   "gfx": "ship_cruiser",
+   "imgs": [
+    "mapinduzi-0.png"
+   ],
+   "aux": [
+    "{hot}RK-30 MAPINDUZI{/}",
+    "Třída: raketový křižník",
+    "Doktrína: saturace municí",
+    "Uzel: 1VAN/3",
+    "{dim}schéma trupu v grafickém režimu{/}"
+   ],
+   "body": [
+    " Třída: raketový křižník, Rudá flotila.",
+    " Doktrína: saturace. Hloubka muničního skladu = výdrž.",
+    {
+     "req": [
+      {
+       "lavo": 2
+      },
+      {
+       "dir": 1,
+       "section": "A"
+      }
+     ],
+     "label": "VOJENSKÁ TECHNIKA · naváděcí systémy",
+     "okey": "ARZENAL-7K2-MIG",
+     "body": [
+      " Naváděcí komplex: pasivní RF zaměřování + terminální infračervené,",
+      " odolné proti aktivnímu rušení; záložní inerciální dráha.",
+      " Hlavice: průbojně-tříštivá, programovatelná roznětka.",
+      " Salvový režim: koordinovaná saturace, time-on-target z více plavidel."
+     ]
+    },
+    " Uzel: 1VAN/3 (bez zbraňové pravomoci — rozhoduje posádka)."
+   ],
+   "okey": "DRESDEN-YO0-EKT"
+  },
+  "burza": {
+   "sec": "tech",
+   "title": "SK-21/b BURZA · eskorta",
+   "lavo": 5,
+   "keys": [
+    "burza",
+    "sk-21",
+    "sk-21/b",
+    "sk21",
+    "eskorta"
+   ],
+   "group": "TECH/SHIP",
+   "imgs": [
+    "burza-0.png"
+   ],
+   "body": [
+    " Třída: eskortní plavidlo.",
+    " Role: doprovod, protiraketová clona, hlídka."
+   ],
+   "okey": "ULANBATAR-PPN-ZIA"
+  },
+  "en": {
+   "sec": "tech",
+   "title": "ÉN · kurýr ISB",
+   "lavo": 4,
+   "keys": [
+    "en",
+    "kuryr",
+    "kuryr isb"
+   ],
+   "body": [
+    " Třída: kurýrní plavidlo Bezpečnostního úřadu.",
+    " Role: utajený přesun aktiv, materiálu a depeší.",
+    "{dim}Aktivum ISB; provoz mimo běžný flotilní rejstřík.{/}"
+   ],
+   "group": "TECH/SHIP",
+   "okey": "DRESDEN-Z8Q-U2I"
+  },
+  "molot": {
+   "sec": "tech",
+   "title": "DK-4 MOLOT · torpédový člun",
+   "lavo": 5,
+   "keys": [
+    "molot",
+    "dk-4",
+    "dk4"
+   ],
+   "group": "TECH/SHIP",
+   "okey": "PRAHA-5FG-F37"
+  },
+  "emek": {
+   "sec": "tech",
+   "title": "TR-23 EMEK · zásobovací",
+   "lavo": 5,
+   "keys": [
+    "emek",
+    "tr-23",
+    "tr23"
+   ],
+   "group": "TECH/SHIP",
+   "okey": "HANOJ-RKH-GMW"
+  },
+  "munice": {
+   "sec": "tech",
+   "title": "Katalog raketové výzbroje",
+   "lavo": 5,
+   "keys": [
+    "rakety",
+    "raketova vyzbroj",
+    "munice"
+   ],
+   "group": "TECH/WEAP",
+   "okey": "HANOJ-EDO-CN2"
+  },
+  "lasery": {
+   "sec": "tech",
+   "title": "Laserové systémy — generace 1–4",
+   "lavo": 4,
+   "keys": [
+    "laser",
+    "lasery",
+    "laserove systemy"
+   ],
+   "group": "TECH/WEAP",
+   "okey": "BAKU-6M7-G16"
+  },
+  "wy": {
+   "sec": "tech",
+   "title": "WEYLAND-YUTANI · syntetici",
+   "lavo": 6,
+   "keys": [
+    "weyland-yutani",
+    "weyland",
+    "yutani",
+    "wy"
+   ],
+   "body": [
+    " Pokročilí syntetici s inhibičními protokoly.",
+    " Sklon k loajalitě vůči skrytým firemním příkazům.",
+    "{dim}Historicky příčina ztrát posádek (viz Nostromo-typ).{/}"
+   ],
+   "group": "TECH/SYN",
+   "okey": "NORILSK-EO7-XA8"
+  },
+  "joe": {
+   "sec": "tech",
+   "title": "SEEGSON · «Working Joe»",
+   "lavo": 6,
+   "keys": [
+    "seegson",
+    "working joe",
+    "joe"
+   ],
+   "body": [
+    " Levnější mannequinová řada; nižší kvalita než WY.",
+    "{alert} Hlášení: dodávka bez inhibitorů chování — sledováno.{/}"
+   ],
+   "group": "TECH/SYN",
+   "okey": "HANOJ-6BH-EN3"
+  }
+ }
+}

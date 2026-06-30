@@ -1,0 +1,256 @@
+{
+ "session": "14. ČERVNA 2175",
+ "agent": {
+  "ident": "MARTINEZ-GIAP",
+  "display": "por. Jiří MARTÍNEZ-GIAP",
+  "post": "ISB · DIR-1 · Sekce A",
+  "clearance": 4,
+  "vocative": "soudruhu poručíku Martínezi-Giape"
+ },
+ "login": {
+  "idents": [
+   "MG-3191",
+   "MARTINEZ-GIAP",
+   "GIAP",
+   "JIRI",
+   "JIRKA"
+  ],
+  "pass": "OZVENA"
+ },
+ "override": {},
+ "lavo": {
+  "1": [
+   "NEJVYŠŠÍ · POLITBURO",
+   "#ff3326"
+  ],
+  "2": [
+   "PŘÍSNĚ TAJNÉ · TOP SECRET",
+   "#ff5a33"
+  ],
+  "3": [
+   "TAJNÉ · SECRET",
+   "#ff8a33"
+  ],
+  "4": [
+   "DŮVĚRNÉ · CONFIDENTIAL",
+   "#ffd24c"
+  ],
+  "5": [
+   "VYHRAZENÉ · RESTRICTED",
+   "#cfe04c"
+  ],
+  "6": [
+   "ISB INTERNÍ · ISB COMMON",
+   "#8fe05a"
+  ],
+  "7": [
+   "SLUŽEBNÍ · OFFICIAL",
+   "#6fe07a"
+  ],
+  "8": [
+   "NEKLASIFIKOVANÉ",
+   "#5fe0a0"
+  ],
+  "9": [
+   "OTEVŘENÉ · OPEN",
+   "#4ce0b0"
+  ],
+  "10": [
+   "VEŘEJNÉ · PUBLIC",
+   "#4ce08a"
+  ]
+ },
+ "sections": [
+  {
+   "id": "reg",
+   "title": "REG · Registry a správa",
+   "groups": [
+    "Organizační struktura",
+    "Vyhlášky a směrnice",
+    "Protokoly a šablony"
+   ],
+   "division": "Registry & Archives Division",
+   "admin": "Fyodor Novák",
+   "updated": "2175"
+  },
+  {
+   "id": "per",
+   "title": "PER · Personální a kádrové spisy",
+   "groups": [
+    "PER/ISB",
+    "PER/MIL",
+    "PER/ASSET",
+    "PER/FOREIGN",
+    "PER/SYN",
+    "PER/RISK"
+   ],
+   "division": "Personnel & Cadre Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "ops",
+   "title": "OPS · Operační spisy",
+   "groups": [
+    "Operace"
+   ],
+   "division": "Operations Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "ci",
+   "title": "CI · Kontrarozvědka a vnitřní bezpečnost",
+   "groups": [
+    "Úniky a infiltrace",
+    "Prověrky",
+    "Ideologické audity"
+   ],
+   "division": "Counterintelligence & Internal Security Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "ast",
+   "title": "AST · Astrografie, systémy a kolonie",
+   "groups": [
+    "AST/SOL",
+    "AST/UISR",
+    "AST/3WE",
+    "AST/UA",
+    "AST/FRONTIER",
+    "AST/ROUTES"
+   ],
+   "division": "Astrographic Survey Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "col",
+   "title": "COL · Kolonie a demografie",
+   "groups": [
+    "Kolonie",
+    "Demografie a rozvoj"
+   ],
+   "division": "Colonial & Demographic Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "tech",
+   "title": "TECH · Technologie, lodě a materiál",
+   "groups": [
+    "TECH/SHIP",
+    "TECH/DRIVE",
+    "TECH/WEAP",
+    "TECH/SYN",
+    "TECH/IND",
+    "TECH/FOREIGN"
+   ],
+   "division": "Technology & Materiel Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "mil",
+   "title": "MIL · Vojenské a flotilové hodnocení",
+   "groups": [
+    "Doktrína",
+    "Připravenost",
+    "Odhady protivníka"
+   ],
+   "division": "Military & Fleet Assessment Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "xen",
+   "title": "XEN · Xenobiologie a anomálie",
+   "groups": [
+    "Úvod a rámec",
+    "Hlavní třídy XEB",
+    "Biochemie",
+    "Metabolismus",
+    "Hazardní třídy",
+    "Země a exofauna",
+    "Protokoly a karanténa",
+    "Evidované organismy"
+   ],
+   "division": "Xenobiology & Anomalies Division",
+   "admin": "",
+   "updated": "2175",
+   "intro": [
+    "{hot}REGISTR XENOBIOLOGIE{/}",
+    "{dim}Samostatný registr zaveden 2101 · klasifikace ustálena od 2109.{/}",
+    "",
+    "{jana}Registr slouží ISB k plnění jejích funkcí — jednotně třídit a sdílet{/}",
+    "{jana}poznatky o mimozemském životě — a zejména k hodnocení operačních rizik:{/}",
+    "{jana}bez shodné klasifikace nelze odhadnout nebezpečnost nálezu ani zacházení.{/}",
+    "",
+    "{dim}Začněte základními spisy (napiš jejich název):{/}",
+    "  {opt}XEB{/} {dim}— systém klasifikace (třídy · biochemie · metabolismus · hazard){/}",
+    "  {opt}HISTORIE XENOBIOLOGIE{/} {dim}— vznik registru a vývoj klasifikace{/}",
+    "",
+    "{dim}Počet spisů v evidenci dle klasifikace — viz rozpis níže.{/}"
+   ]
+  },
+  {
+   "id": "for",
+   "title": "FOR · Cizí mocnosti a korporace",
+   "groups": [
+    "FOR/3WE",
+    "FOR/UA",
+    "FOR/ICSC",
+    "FOR/CORP",
+    "FOR/NEUTRAL",
+    "FOR/DIPLOMACY"
+   ],
+   "division": "Foreign Powers & Corporate Analysis Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "his",
+   "title": "HIS · Historie a dějiny",
+   "groups": [],
+   "division": "Historical Records Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "doc",
+   "title": "DOC · Ideologie, právo a doktrína",
+   "groups": [],
+   "division": "Doctrine, Law & Ideology Division",
+   "admin": "",
+   "updated": "2175"
+  },
+  {
+   "id": "gov",
+   "title": "GOV · Stát a ministerstva",
+   "groups": [
+    "Ministerstvo rozvoje",
+    "Ministerstvo obrany",
+    "Ministerstvo vnitra"
+   ],
+   "division": "State & Ministries Liaison Division",
+   "admin": "",
+   "updated": "2175"
+  }
+ ],
+ "entryFiles": [
+  "entries_reg.json",
+  "entries_per.json",
+  "entries_ops.json",
+  "entries_ci.json",
+  "entries_ast.json",
+  "entries_col.json",
+  "entries_tech.json",
+  "entries_mil.json",
+  "entries_xen.json",
+  "entries_for.json",
+  "entries_his.json",
+  "entries_doc.json",
+  "entries_gov.json"
+ ]
+}

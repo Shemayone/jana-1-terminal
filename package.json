@@ -1,0 +1,17 @@
+{
+  "name": "jana-1-isb-archive-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Server-side protected backend for the JANA/1 ISB archive terminal. Lore + credentials stay on the server; the browser only ever receives entries the logged-in agent's LAVO clearance permits.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "express-session": "^1.18.0"
+  }
+}

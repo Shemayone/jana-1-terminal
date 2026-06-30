@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "MARTINEZ-GIAP",
+      "idents": ["MG-3191", "MARTINEZ-GIAP", "GIAP", "JIRI", "JIRKA"],
+      "pass": "OZVENA",
+      "display": "por. Jiří MARTÍNEZ-GIAP",
+      "rank": "poručík",
+      "post": "ISB · DIR-1 · Sekce A",
+      "clearance": 4,
+      "dir": 1,
+      "section": "A",
+      "service": "0591",
+      "vocative": "soudruhu poručíku Martínezi-Giape"
+    },
+    {
+      "id": "VATUTIN",
+      "idents": ["MG-1147", "VATUTIN", "BORIS"],
+      "pass": "VLAD",
+      "display": "plk. Boris VATUTIN",
+      "rank": "plukovník",
+      "post": "ISB · DIR-1 · Sekce A · řídící důstojník (Giap)",
+      "clearance": 3,
+      "dir": 1,
+      "section": "A",
+      "service": "0347",
+      "vocative": "soudruhu plukovníku Vatutine"
+    },
+    {
+      "id": "WIEDERMANN",
+      "idents": ["AG-3204", "WIEDERMANN", "JAN"],
+      "pass": "KOMETA",
+      "display": "por. Jan WIEDERMANN",
+      "rank": "poručík",
+      "post": "ISB · DIR-2 · Sekce A",
+      "clearance": 4,
+      "dir": 2,
+      "section": "A",
+      "service": "0498",
+      "vocative": "soudruhu poručíku Wiedermanne"
+    },
+    {
+      "id": "ZOLTAN",
+      "idents": ["AA-0042", "ZOLTAN", "PETAR"],
+      "pass": "ORLICE",
+      "display": "genmjr. Petar ZOLTÁN",
+      "rank": "generálmajor",
+      "post": "ISB · DIR-1 · velení",
+      "clearance": 2,
+      "dir": 1,
+      "section": "Ř",
+      "service": "0002",
+      "vocative": "soudruhu generálmajore Zoltáne"
+    }
+  ]
+}

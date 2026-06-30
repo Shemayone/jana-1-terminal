@@ -1,0 +1,131 @@
+{
+ "entries": {
+  "groombridge": {
+   "sec": "ast",
+   "title": "GROOMBRIDGE 34",
+   "lavo": 6,
+   "keys": [
+    "groombridge",
+    "groombridge 34",
+    "kirilova",
+    "binarni system",
+    "domovsky system rude flotily",
+    "jitrni slava"
+   ],
+   "group": "AST/UISR",
+   "gfx": "system_groombridge",
+   "star": "Groombridge 34",
+   "aux": [
+    "{hot}RYCHLÁ REFERENCE{/}",
+    "Binární systém · ~11,6 sv. roku",
+    "Hlavní: GR-34 A (M trpaslík)",
+    "Průmyslové jádro Rudé flotily",
+    "{dim}viz hlavní spis pro detaily{/}"
+   ],
+   "body": [
+    "{dim}UISR · Astrografická a politická reference · 2174{/}",
+    "",
+    "Binární systém červených trpaslíků, ~11,6 světelného roku od Sol. Chladné, matné, vzplanutími sužované, kovem bohaté pohraničí. Hodnotu nemá pro pohodlí, nýbrž proto, že je blízko, hájitelné, průmyslově využitelné a politicky bezpečné.",
+    "",
+    "{hot}— Hvězdy —{/}",
+    "Groombridge 34 A — hlavní hvězda, červený trpaslík třídy M; matné rudě oranžové světlo, úzká obyvatelná zóna, časté erupce.",
+    "Groombridge 34 B — menší, vzdálenější druh; pro Jitřní slávu bez znatelného tepla, na noční obloze jako výrazná rudá jiskra.",
+    "",
+    "{hot}— Uspořádání systému (2174) —{/}",
+    "Průmyslová zóna A, průzkumná zóna B a vnější sdílená kometární rezerva.",
+    " · A-I „Kirilové oharek\" — tvrdý, slapově trýzněný svět u hvězdy; automatizovaný průzkum surovin.",
+    " · A-II Jitřní sláva — jediná velká obydlená planeta (viz samostatný spis).",
+    " · A-III „Sněhulák\" — zmrzlý skalní svět (~0,40–0,45 AU, ~0,65 g, ~−95 °C); observatoře, záložní datové trezory, naslouchací stanoviště.",
+    " · A-IV „Pás černého prachu\" — vnitřní pás asteroidů (~0,65–0,85 AU); uhlíkatá, kovová a silikátová tělesa; těžba, depa tahačů, krytá stanoviště.",
+    " · A-V „Sestra\" — vnější ledová skála (~1,1–1,4 AU, ~0,35 g, pod −150 °C); palivová depa, nouzové úkryty, senzory.",
+    "",
+    "{hot}— Zóna B / kometární rezerva —{/}",
+    " · B-I „Jiskra-B\" — malá vnitřní skála; majáky a monitoring erupcí.",
+    " · B-II „Lenoch\" — oficiálně průzkumné těleso, neoficiálně utajená naslouchací stanice.",
+    " · Vnější sdílená kometární rezerva — řídké pole ledových planetesimál; odběr vody a těkavých látek.",
+    "",
+    "{dim}Souvztažný spis: JITŘNÍ SLÁVA · Dělnická republika.{/}"
+   ],
+   "okey": "RIGA-48G-LDX"
+  },
+  "sol": {
+   "sec": "ast",
+   "title": "SOLÁRNÍ SOUSTAVA · SOL",
+   "lavo": 7,
+   "keys": [
+    "sol",
+    "slunecni soustava",
+    "solarni soustava",
+    "zeme",
+    "terra"
+   ],
+   "group": "AST/SOL",
+   "star": "Sol",
+   "aux": [
+    "{hot}SOL — JÁDRO SVAZU{/}",
+    "19 socialistických republik",
+    "Sídlo Presidia a CPR",
+    "{dim}schématická mapa →{/}"
+   ],
+   "body": [
+    " 19 socialistických republik v soustavě Sol.",
+    " Sídlo Presidia a aparátu CPR.",
+    "{dim}Srdce Svazu; těžiště obyvatelstva a výroby.{/}"
+   ],
+   "okey": "BELEHRAD-F80-F5X",
+   "imgs": [
+    "sol-0.png"
+   ]
+  },
+  "pol3191": {
+   "sec": "ast",
+   "title": "POL-3191 (NEUTRÁLNÍ)",
+   "lavo": 3,
+   "keys": [
+    "pol-3191",
+    "pol3191",
+    "pol 3191",
+    "3191",
+    "neutralni system"
+   ],
+   "body": [
+    "{alert}▌ TAJNÉ — operační stopa Sekce A ▐{/}",
+    " Neutrální soustava; Alexandria Station.",
+    " Dějiště operace NGOC TRAI / Purple Tear (2174).",
+    " Korporátně-xenobiologický uzel; kontakt s WY/Seegson.",
+    "{dim}Zde v roce 2174 započala kompromitace identity agenta MG.{/}"
+   ],
+   "group": "AST/FRONTIER",
+   "okey": "BELEHRAD-KPQ-C71"
+  },
+  "h301": {
+   "sec": "ast",
+   "title": "H-301 (XENOBIO STANICE)",
+   "lavo": 2,
+   "keys": [
+    "h-301",
+    "h301",
+    "stanice h-301",
+    "xenobio stanice"
+   ],
+   "group": "AST/FRONTIER",
+   "gfx": "station_h301",
+   "aux": [
+    "{alert}OPERAČNÍ CÍL 2175{/}",
+    "Xenobio stanice — bez lidí",
+    "Personál: androidi Kraisorn-4",
+    "Vazba: WY — Siam Nakhon — 3WE",
+    "{dim}doporučen dálkový průzkum{/}"
+   ],
+   "body": [
+    "{alert}▌ PŘÍSNĚ TAJNÉ — primární operační cíl 2175 ▐{/}",
+    " Extrasolární xenobiologická stanice.",
+    " Personál: androidi 4. generace (SNSS Kraisorn-4).",
+    " Provoz v biologicky rizikovém prostředí bez lidí.",
+    " Indikovaná vazba: Weyland-Yutani — Siam Nakhon — Trojříše.",
+    "{dim}Doporučeno: dálkový průzkum, poté malý infiltrační tým.{/}"
+   ],
+   "okey": "HAVANA-VXJ-E7W"
+  }
+ }
+}

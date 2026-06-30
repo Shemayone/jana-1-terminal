@@ -1,0 +1,1055 @@
+{
+ "entries": {
+  "xeb_prehled": {
+   "sec": "xen",
+   "title": "XEB — systém klasifikace xenobiologie",
+   "code": "XEB",
+   "okey": "SOFIE-KO4-4NW",
+   "lavo": 5,
+   "keys": [
+    "xeb",
+    "prehled"
+   ],
+   "group": "Úvod a rámec",
+   "imgs": [
+    "A.png",
+    "B.png",
+    "C.png"
+   ],
+   "body": [
+    " XEB — Xenobiological Entity Baseline. Hrubá bezpečnostně-vědecká klasifikace xenobiologických entit; obdoba „domény“, bez nároku na klasickou taxonomii pro potřeby ozbrojených sil UISR a sborů ISB, ÚVR.",
+    "",
+    "{dim}────────────────────{/}",
+    "",
+    "{jana}Hlavní třídy:{/}",
+    "",
+    " XEB-0 neověřená biosignatura     ·  XEB-A acelulární replikátory",
+    "",
+    " XEB-B jednoduché jednobuněčné    ·  XEB-C komplexní jednobuněčné",
+    "",
+    " XEB-D koloniální / biofilmové    ·  XEB-E mnohobuněčné sessilní ",
+    "",
+    " XEB-F mnohobuněčné motilní       ·  XEB-G superorganismy / distribuované",
+    "",
+    " XEB-H syntetické / upravené      ·  XEB-X neklasifikovatelné / anomální",
+    "",
+    "{dim}────────────────────{/}",
+    "",
+    "{jana}Formát záznamu:{/} XEB-[třída]/[biochemie]/[metabolismus]/[hazard]/[datum klasifikace]",
+    "",
+    " biochemie: DNA · DNA-I · XNA · NNA · PRO · LIP · MIN · SIL · B9",
+    "",
+    " metabolismus: PHO · CHE · HET · PAR · SAP · RAD · MIX · UNK",
+    "",
+    " hazard: HZ0–HZ5 (operační riziko)",
+    "",
+    " datum klasfiikace: rok 2090–2175 - pořadové číslo",
+    "",
+    {
+     "req": [
+      {
+       "lavo": 3
+      },
+      {
+       "dir": 1,
+       "section": "A"
+      }
+     ],
+     "label": "NÁZEV ÚSEKU",
+     "okey": "HAVANA-789-4f4",
+     "body": [
+      "",
+      " příklad: XEB-B/XNA-PAR/HZ2/2141-004",
+      ""
+     ]
+    },
+    "",
+    "{dim}────────────────────{/}",
+    "",
+    "{jana}XEN / REF / XEB-1 — Vědecký základ klasifikace tříd:{/}",
+    "",
+    "{dim}Rozšířený odborný komentář k §7 předpisu ÚAE. Eviduje nově analytická skupina sekce X; klasifikaci napsal tým vědeckých pracovníků Xenobiologického státního Institutu v Petrohradě.{/}",
+    "",
+    "{hot}Proč „Xenobiological Entity Baseline\", a nikoli taxonomie ={/}",
+    "",
+    "Pozemská biologická systematika je svou povahou fylogenetická: předpokládá univerzálního společného předka a třídí organismy podle míry odvozené příbuznosti, tedy podle topologie jediného evolučního stromu. Tento předpoklad propůjčuje pojmům druh, rod a kmen jejich operační smysl, neboť dovoluje rekonstruovat sdílené znaky jako synapomorfie zděděné po společném původu. Mimozemská biologie tento předpoklad postrádá. Mezi formou dokumentovanou v soustavě Groombridge 34 a formou z AG-4550 neexistuje doložitelná genealogická kontinuita, sdílený informační polymer ani společný metabolický základ; jakákoli morfologická či funkční shoda je proto nutně buď náhodná, nebo konvergentní, nikoli homologická.",
+    "Klasifikace XEB z toho vyvozuje metodologický důsledek: rezignuje na rekonstrukci příbuznosti a zavádí členění podle organizačního grádu, tedy podle dosažené úrovně strukturní a funkční složitosti, nikoli podle původu. Terminologicky je třeba odlišit grádus (úroveň organizace dosažitelná nezávisle více liniemi) od kladu (monofyletická skupina vymezená společným předkem). Třídy XEB jsou výslovně grády, nikoli klady. Příslušnost dvou entit k téže třídě tedy nevypovídá nic o jejich vztahu; konstatuje pouze srovnatelnou úroveň organizace, k níž obě dospěly. Jev, kdy nepříbuzné linie nezávisle dosahují téhož funkčního řešení pod tlakem shodných fyzikálních omezení, označujeme jako konvergenci a v xenobiologii jej pokládáme nikoli za výjimku, nýbrž za očekávaný základní stav.",
+    "Vnitřní logika soustavy spočívá na škále organizační složitosti, jejíž zlomy odpovídají tomu, co pozemská teorie označuje jako hlavní evoluční přechody: vznik buňky, vznik složité buňky, vznik mnohobuněčnosti a vznik integrovaných nadindividuálních celků. Třídy XEB-0 a XEB-B až XEB-G tvoří tuto vzestupnou osu. Tři další třídy stojí mimo ni z principiálních důvodů: XEB-A (subcelulární replikátory, jež leží pod prahem buňky a nelze je do škály grádů smysluplně zařadit), XEB-H (formy definované původem v záměrné konstrukci, nikoli grádem) a XEB-X (formy překračující samo vymezení živého). Tyto třídy nejsou hierarchicky vyšší ani nižší; jsou ortogonální vůči ose organizace.",
+    "Páteří klasifikace je proto pomyslný žebřík organizace, po němž stoupá složitost a integrace (XEB-0 → B → C → D → E → F → G). Vedle žebříku stojí tři odbočky, které se na něj nevejdou: replikátory bez buňky (XEB-A), entity vzniklé prokázaným záměrem, nikoli evolucí, či jiným mechanismem nespočívající v lidské manipulaci s entitou (XEB-H), a entity, jež se vymykají samotnému rozhraní „živé/neživé\" (XEB-X). Tyto třídy nejsou „výš\" ani „níž\" — leží mimo žebřík.",
+    "",
+    "{dim}Ke každé třídě, biochemii, metabolismu i hazardu existuje samostatný spis. Každý spis podléhá aktualizacím{/}",
+    "",
+    "{dim}Úplná klasifikace, či nejasnosti při klasifikaci ve struktuře adresujte vedoucímu důstojníkovi sekce. X DIR1. Ve významných případech je klasifikace opravena o případné podtřídy, nebo kumulaci tříd nebo kategorií.{/}"
+   ]
+  },
+  "xeb_historie": {
+   "sec": "xen",
+   "title": "Historie xenobiologie a registru",
+   "code": "XEN/HISTORIE",
+   "okey": "BAKU-86B-1G0",
+   "lavo": 6,
+   "keys": [
+    "historie",
+    "xenobiologie",
+    "dejiny"
+   ],
+   "group": "Úvod a rámec",
+   "body": [
+    "",
+    "XEN/HISTORIE: Historie xenobiologie a registru",
+    "Historicko-vědecký spis. Eviduje analytická skupina sekce X. Dějinný rámec sekce XEN a klasifikace XEB. Soustavy uvedeny podle svazového hvězdného atlasu, stav k roku 2171.",
+    "{rule}──────────────────────────────────────────────{/}",
+    "{hot}Vznik a ustálení registru{/}",
+    "Samostatný registr xenobiologie byl při ISB zaveden roku 2101, kdy množství hlášení o mimozemském biologickém materiálu přerostlo možnosti běžné evidence. Klasifikační systém XEB se ustálil roku 2109 a od té doby je závazný.",
+    "Význam pro ISB je v tom, že jednotná evidence umožňuje třídit a sdílet poznatky napříč direktoráty a především hodnotit operační rizika. Bez shodné klasifikace nelze odhadnout nebezpečnost nálezu, určit karanténu ani zacházení.",
+    "Předchůdci: první kontakt a jeho utajení",
+    "Je nutné předeslat, že nálezy zde evidované jsou prvními nálezy Svazu, nikoli prvními nálezy lidstva. Vůbec první doložený kontakt s mimozemským biologickým materiálem učinila společnost Weyland-Yutani ještě v éře pomalých displacementových pohonů, v jedné z blízkých soustav do dvaceti světelných let od Země, dnes pod správou Trojříše; podle pozdějších, neúředně uniklých údajů šlo o okolí Epsilon Eridani. Weyland-Yutani své objevy zásadně nezveřejňuje a vede je jako firemní tajemství. Do veřejného prostoru se proto dostávají převážně oklikou, totiž skrze kolonisty, kteří poruší svou mlčenlivost a smluvní závazky. Svaz tedy vstupoval do oboru s vědomím, že část poznání je již uzamčena v korporátních archivech, k nimž nemá přístup, a že vlastní evidence registru zachycuje jen tu část dějin, která se odehrála pod svazovou správou nebo unikla z korporátního utajení.",
+    "První nálezy Svazu (2087 až 2101)",
+    "První nálezy učiněné přímo Svazem spadají do konce dvacátých let, do prvních let jeho trvalého mezihvězdného provozu. Tehdy ještě neexistovala jednotná evidence a materiál se vedl roztříštěně po jednotlivých výpravách a ústavech, což se později ukázalo jako vážný nedostatek.",
+    "Za první oficiálně uznaný nález Svazu se pokládá takzvaný usazeninový lišejník z měsíce bílého trpaslíka Van Maanenovy hvězdy, ohlášený roku 2087. Forma byla zprvu popsána jako přisedlý povlak na minerálním podloží, schopný pomalého růstu z chemických gradientů. V dnešní klasifikaci ji vedeme jako XEB-E/MIN/CHE/HZ1/2087-001. Popis pořídila výprava vedená akademičkou Marií Sokolovovou-Andersenovou, jejíž pozdější monografie Povlaky na mrtvém kameni (2092) je první knihou oboru a dodnes se cituje jako jeho zakládající text.",
+    "V téže době byly zaznamenány první mikrobiální nálezy. Roku 2089 popsala výprava na ledovém měsíci soustavy LHS-26, u kolonie Perdition, podpovrchové chemotrofní bakterie žijící z rozhraní redukčních a oxidačních vrstev, vedené dnes jako XEB-B/DNA-I/CHE/HZ1/2089-004. Šlo o vůbec první svazové doložení zrcadlové biochemie, tedy formy chemicky blízké pozemské, avšak s obrácenou chiralitou, a tedy s pozemským životem vzájemně neslučitelné. Tento nález proslavil jméno profesorky Lê Thị Hồngové, jejíž studie Zrcadlový život pod ledem (2095) zavedla do oboru samotný pojem zrcadlové chemie.",
+    "Založení registru a první klasifikace (2101 až 2120)",
+    "Bezprostředním podnětem k založení registru roku 2101 byl rostoucí počet hlášení, který znemožňoval srovnání nálezů z různých výprav. Prvním vedoucím registru byl jmenován doktor Tomáš Březina, jehož zakládající studie Pravidla jednotné evidence xenobiologického materiálu (2103) položila základ archivní praxe, na níž stojí dnešní ÚAE.",
+    "Léta po založení registru byla obdobím horečného třídění a sporů o kritéria, dokud se roku 2109 neustálil systém XEB v dnešní podobě čtyř vrstev. Hlavní zásluhu na jeho sjednocení má komise vedená profesorem Arminem Kovačem, jehož soustavná stať Základ klasifikace xenobiologických entit (2110) je dodnes závazným výkladem soustavy a dala oboru i samotnou zkratku XEB.",
+    "Z nálezů tohoto období je významný takzvaný rudý biofilm z teplých pramenů terraformované kolonie Zeus v soustavě HAT-P-13, ohlášený roku 2106 a vedený jako XEB-D/DNA-I/PHO/HZ2/2106-018. Byla to první forma, u níž bylo nutné stanovit karanténní zacházení, neboť biofilm prokázal schopnost uchytit se i mimo místo nálezu; právě tento případ vedl k zpřísnění pravidel a k zavedení stupně HZ2 jako výchozího režimu pro neprozkoumané formy.",
+    "Zralé období registru (2120 až 2160)",
+    "S rozšířením Svazu do dalších soustav přibývalo nálezů a obor se ustálil v rutinní, soustavné práci. Z tohoto období pochází většina dnes evidovaných nízkorizikových taxonů.",
+    "Roku 2124 byla na suchém tělese kolonie Angkor v soustavě KOI-494 popsána soustava přisedlých houboidních organismů žijících z přímého světla mateřské hvězdy, vedená jako XEB-E/XNA/PHO/HZ1/2124-052. Šlo o první svazové potvrzení cizí dědičnosti typu XNA u makroskopické formy, tedy informačního polymeru zcela odlišného od pozemských nukleových kyselin. Nález popsal docent Oyunbileg Damdin, jehož rozsáhlá studie Přisedlý život cizích sluncí (2129) je klasickým dílem o exoflóře.",
+    "Roku 2138 byla z hlubinného prostředí oceánské kolonie M'Toa v soustavě KOI-448 ohlášena vláknitá síť propojených mikrobiálních jednotek chovající se jako jeden celek, vedená jako XEB-G/DNA-I/CHE/HZ2/2138-077. Byl to první doložený distribuovaný organismus, u něhož ztratila smysl otázka po počtu jedinců. Jeho objevitelka, kandidátka věd Zofia Mazurová, shrnula případ ve studii Síť místo jedince (2141), která do oboru uvedla pojem distribuované entity.",
+    "Z mikrobiálních a virových nálezů tohoto období jmenujme alespoň tři, vesměs nízkorizikové. Roku 2131 byly na kolonii Hualien v soustavě KOI-227 popsány saprotrofní bakterie rozkládající odumřelou exoflóru, vedené jako XEB-B/XNA/SAP/HZ1/2131-061. Roku 2146 byl ve městě Horizon v soustavě KOI-438 zaznamenán acelulární replikátor napadající výhradně místní mikroby, neškodný pozemskému životu, vedený jako XEB-A/XNA/PAR/HZ2/2146-090; šlo o první svazový exovirus v užším smyslu a jeho popis pořídil profesor Sándor Takács, autor stati Cizí nákazy cizích hostitelů (2150). Roku 2155 byla na kolonii Corinth v soustavě KOI-571 popsána mixotrofní řasovitá forma kombinující světlo a chemické zdroje, vedená jako XEB-E/XNA/MIX/HZ1/2155-112.",
+    "Ztráty raného období",
+    "Dějiny oboru mají i temnou stránku, kterou registr eviduje bez příkras. V raných desetiletích kolonizace byla místní biologie často ničena dříve, než mohla být popsána, ve prospěch osídlení a zemědělství. Nejznámějším případem je neutrální soustava AG-4550 se stanicí Alexandria, kde byla původní xenofauna cíleně zlikvidována, aby uvolnila místo pozemským druhům, totiž inseminaci planety pozemskou biotou a chovu upraveného skotu na pastvinách. Tento postup nebyl výlučně korporátní ani cizí. I Svaz se až do čtyřicátých let dopouštěl nešťastného ničení místních organismů, zpravidla z provozního tlaku a z podcenění jejich hodnoty, dříve než se evidence a karanténní kázeň plně prosadily. Tyto ztráty jsou dnes pokládány za nenahraditelné a jsou jedním z hlavních důvodů, proč registr klade takový důraz na zařazení a ochranu nálezu ještě před jakýmkoli zásahem do prostředí.",
+    "Současné období (2160 až 2174)",
+    "Poslední dvě desetiletí jsou ve znamení rostoucího počtu nálezů ve sporných a neutrálních oblastech, kde se zájmy Svazu střetávají s korporacemi a cizími mocnostmi, a kde proto roste i podíl forem vedených s utajením.",
+    "Z bezpečně nízkorizikových nálezů tohoto období uveďme roku 2163 přisedlé korálovité organismy filtrující látky z husté atmosféry světa u soustavy GL643, kolonie Nový Kyjev, vedené jako XEB-E/B9/CHE/HZ1/2163-130. Roku 2168 byla na neutrálním tělese Frontieru, v soustavě GJ1224 zvané Chitin, popsána koloniální slizová rohož snášející vysokou úroveň záření, vedená jako XEB-D/XNA/RAD/HZ2/2168-145; šlo o první doložení radiotrofie u koloniální formy a popsala je výprava doktorky Ingrid Halvorsenové, autorky stati Život v záření (2171). Nález na neutrálním tělese měl i zpravodajský rozměr, neboť o totéž stanoviště projevily zájem korporátní subjekty, a evidence formy se proto vedla souběžně po vědecké i operační linii.",
+    "Současně se v tomto období objevují první nálezy s vyšším stupněm hazardu, jejichž podrobnosti spadají mimo tento přehledový spis. Patří mezi ně formy vedené s karanténním omezením i případy, u nichž je důvodné podezření na umělý původ, a tedy na zařazení do třídy XEB-H. Tyto spisy se vedou samostatně, s omezeným přístupem, a vážou se převážně na sporné a neutrální oblasti Frontieru, kde je dohled Svazu slabý a kde se sbíhají zájmy cizích mocností a korporací. V dějinném přehledu se uvádějí pouze tím, že existují; jejich rostoucí počet je sám o sobě význačným rysem současného období a důvodem ke zvýšené pozornosti oboru i ISB.",
+    "",
+    {
+     "req": [
+      {
+       "lavo": 2
+      },
+      {
+       "dir": 1,
+       "section": "A"
+      }
+     ],
+     "label": "VYJMUTO - druhy z cenzurovaného původního článku",
+     "okey": "pruser",
+     "body": [
+      "XEB-F/XNA/MIX/HZ3/2166-007 {chip1}",
+      "XEB-A/PRO/PAR/HZ4/2169-203 {chip2}",
+      "XEB-F/SIL/HET/HZ3/2172-241 {chip2}"
+     ]
+    },
+    "",
+    "{rule}──────────────────────────────────────────────{/}",
+    "{hot}Shrnutí{/}",
+    "",
+    "Dějiny svazové xenobiologie vedou od roztříštěných nálezů konce dvacátých let přes založení registru roku 2101 a ustálení klasifikace XEB roku 2109 až k dnešní soustavné evidenci. Je třeba mít na paměti, že prvenství v kontaktu s mimozemským životem náleží Weyland-Yutani a zůstává z velké části uzamčeno v korporátním utajení, takže svazová evidence zachycuje jen část skutečných dějin oboru. Naprostá většina forem zaznamenaných Svazem jsou nízkoriziková přisedlá, koloniální a mikrobiální tělesa do stupně HZ2 včetně, tedy lišejníkové a houboidní povlaky, bakterie, řasovité formy a viry napadající výhradně místní hostitele, rozeseté po svazových soustavách od Van Maanenovy hvězdy po vnější kolonie. Tento obraz biosfér vesměs prostých a pro člověka málo nebezpečných je dějinným pravidlem oboru. Právě proto, a poučen nenahraditelnými ztrátami raného období, klade registr takový důraz na ochranu nálezu a věnuje vzácným výjimkám, formám vysokého hazardu a formám pravděpodobně umělým, soustředěným zejména na neutrálním Frontieru, nesrovnatelně vyšší pozornost, než by odpovídalo jejich počtu."
+   ]
+  },
+  "xeb_cls_0": {
+   "sec": "xen",
+   "title": "XEB-0 — Neověřená biosignatura",
+   "code": "XEB-0",
+   "okey": "LUANDA-CW0-VMJ",
+   "lavo": 5,
+   "keys": [
+    "xeb-0",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    "XEB-0 není třídou organismů, nýbrž třídou nerozhodnutého statusu. Zahrnuje usazeniny, domnělé biofilmové stopy, izotopové a chemické anomálie, struktury fosilního charakteru a inaktivní materiál, u nichž nelze rozlišit biogenní a abiogenní původ. Toto vymezení reflektuje trvalý problém definice života: kritéria obvykle uváděná (metabolismus, replikace, udržování nerovnovážného stavu, dědičná variabilita) splňují i některé ryze fyzikálně-chemické systémy, zatímco hraniční biologické entity některá z nich nesplňují. Hranice živé a neživé sféry proto není ostrá demarkace, nýbrž pásmo s nenulovou šíří. XEB-0 je institucionálním vyjádřením této neurčitosti a zároveň ochranou proti předčasné interpretaci: přeřazení do některé živé třídy je vždy aktivním rozhodnutím komise opřeným o pozitivní důkaz, nikoli implicitním předpokladem.",
+    "",
+    {
+     "req": [
+      {
+       "lavo": 2
+      },
+      {
+       "dir": 1,
+       "section": "A"
+      }
+     ],
+     "label": "NÁZEV ÚSEKU",
+     "okey": "MESTO-KLIC",
+     "body": [
+      "{chip2}Operační poznámka (DIR-1/Sekce A). Status XEB-0 znamená, že o povaze nálezu není rozhodnuto. V poli se proto vědecká opatrnost komise nepřenáší na operativce jako neutralita, nýbrž jako horní mez rizika. Dokud není status nezávisle uzavřen, nakládá se s materiálem jako s neklasifikovaným organismem v zacházecím režimu nejméně HZ2, tedy s předpokladem patogenity, toxicity nebo ekologické závadnosti. Nižší úroveň opatření je přípustná teprve po pozitivním vyloučení rizika, nikdy ne z pouhé absence důkazu.",
+      "Druhou a stejně závaznou složkou je utajení. Samotná existence nálezu XEB-0, jeho poloha, okolnosti i to, že vůbec vzniklo podezření na biosignaturu, jsou zpravodajsky citlivé bez ohledu na to, zda se nakonec potvrdí život. Nepotvrzený nález má vysokou hodnotu pro protistranu právě svou nejednoznačností: prozrazuje směr našeho zájmu, předbíhá naše vlastní rozhodnutí a otevírá prostor pro reakci dříve, než zaujmeme stanovisko. Nejde-li operační rozkaz výslovně proti tomu, operativec přítomnost i pouhou informaci o takovém podezření za každou cenu skryje a zamezí jejímu úniku. To zahrnuje zabezpečení vzorku a dat, omezení okruhu vědoucích na nezbytné minimum, vyloučení nešifrovaného přenosu a krytí vlastního zájmu o lokalitu. Hlášení vede výhradně řídícímu důstojníkovi zabezpečeným kanálem; mimo tento kanál nález neexistuje."
+     ]
+    },
+    ""
+   ]
+  },
+  "xeb_cls_a": {
+   "sec": "xen",
+   "title": "XEB-A — Acelulární replikátory",
+   "code": "XEB-A",
+   "okey": "HAVANA-KLP-FNN",
+   "lavo": 6,
+   "keys": [
+    "xeb-a",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    "XEB-A sdružuje entity replikující se bez vlastního buněčného aparátu, tedy analogy virů, viroidů, prionů a genetických parazitů, závislé na metabolismu hostitele. Z hlediska organizační složitosti leží pod nejjednodušší buňkou, soustava je však neřadí na spodní příčku osy grádů, nýbrž stranou. Důvodem je odlišná ontologická povaha: replikátor je primárně přenášená informace, nikoli soběstačný metabolický systém; nešíří se růstem vlastní struktury, nýbrž přepisem v cizí struktuře. Tato vlastnost z něj činí kategorii s nejvyšším potenciálem latentního a rychlého šíření, což odůvodňuje její trvale zvýšené bezpečnostní sledování nezávisle na nízké strukturní složitosti."
+   ]
+  },
+  "xeb_cls_b": {
+   "sec": "xen",
+   "title": "XEB-B — Jednoduché jednobuněčné",
+   "code": "XEB-B",
+   "okey": "LUANDA-B5A-U1F",
+   "lavo": 6,
+   "keys": [
+    "xeb-b",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    "XEB-B: buněčný grádus a energetický práh",
+    "XEB-B odpovídá prokaryotickému stupni, tedy buňce bez membránou ohraničeného jádra, analogu bakterií a archeí, včetně forem chemotrofních, anaerobních a extrémofilních. Z dosavadní evidence i z obecných úvah o pravděpodobnosti vzniku jde o nejrozšířenější a environmentálně nejodolnější úroveň života, kterou lze v cizích biosférách očekávat jako modální nález.",
+    ""
+   ]
+  },
+  "xeb_cls_c": {
+   "sec": "xen",
+   "title": "XEB-C — Komplexní jednobuněčné",
+   "code": "XEB-C",
+   "okey": "BELEHRAD-FFB-M6Z",
+   "lavo": 6,
+   "keys": [
+    "xeb-c",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Analog eukaryot; organely, složitá membrána, améboidní a predátorské formy.",
+    "",
+    "Přechod k XEB-C, tedy ke složité buňce s vnitřní kompartmentalizací a organelami (analog eukaryot), nepředstavuje pouhý nárůst velikosti, nýbrž kvalitativní bioenergetický zlom. Podle chemiosmotického modelu energetiky je dosažení rozsáhlého genomu a vnitřní specializace podmíněno internalizací vyhrazených energetických jednotek (na Zemi mitochondrií endosymbiotického původu), jež zvyšují dostupný energetický výdej na jednotku genetické informace o několik řádů. Hranice mezi XEB-B a XEB-C proto neměří rozměr, nýbrž to, zda buňka zůstala prostým reakčním objemem, anebo si vybudovala strukturu schopnou energeticky unést výrazně vyšší organizační složitost. Do XEB-C náležejí i améboidní a aktivně predátorské jednobuněčné formy, u nichž je tato vnitřní specializace doložena."
+   ]
+  },
+  "xeb_cls_d": {
+   "sec": "xen",
+   "title": "XEB-D — Koloniální a biofilmové",
+   "code": "XEB-D",
+   "okey": "LUANDA-SKO-9KV",
+   "lavo": 6,
+   "keys": [
+    "xeb-d",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Biofilmy, slizové kolonie, mikrobiální rohože, symbiotická konsorcia.",
+    "",
+    "XEB-D zachycuje přechodový stupeň mezi jednobuněčností a pravou mnohobuněčností: koloniální a biofilmové formy, slizové kolonie, mikrobiální rohože a symbiotická konsorcia. Jednotky zde vykazují kooperaci a dělbu funkcí, celek však dosud nedosáhl integrace jediného organismu. Třída je teoreticky významná, neboť dokumentuje samotný práh jednoho z hlavních evolučních přechodů dříve, než je dovršen.",
+    "Nad tímto prahem se osa organizace větví, a toto větvení tvoří koncepční jádro soustavy. Dělicím kritériem není složitost ani chemie, nýbrž základní trofická strategie. XEB-E sdružuje sessilní makroorganismy, tedy formy přisedlé a nepohyblivé, jež získávají zdroje z bezprostředního okolí (fotosyntetické, chemosyntetické, filtrující, rostlinné, houboidní a korálovité; flora-analog). "
+   ]
+  },
+  "xeb_cls_e": {
+   "sec": "xen",
+   "title": "XEB-E — Mnohobuněčné sessilní",
+   "code": "XEB-E",
+   "okey": "RIGA-2NN-K3F",
+   "lavo": 6,
+   "keys": [
+    "xeb-e",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Flora-analog; rostlinné, houboidní, korálovité, filtrační, foto/chemosyntetické makroorganismy.",
+    "",
+    "XEB-E sdružuje sessilní makroorganismy, tedy formy přisedlé a nepohyblivé, jež získávají zdroje z bezprostředního okolí (fotosyntetické, chemosyntetické, filtrující, rostlinné, houboidní a korálovité; flora-analog)"
+   ]
+  },
+  "xeb_cls_f": {
+   "sec": "xen",
+   "title": "XEB-F — Mnohobuněčné motilní",
+   "code": "XEB-F",
+   "okey": "HAVANA-36D-WEH",
+   "lavo": 6,
+   "keys": [
+    "xeb-f",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Fauna-analog; pohyblivé formy, predátoři, parazité, létající/plovoucí/lezoucí organismy.",
+    "",
+    "XEB-F sdružuje motilní makroorganismy, tedy formy schopné lokomoce a aktivního vyhledávání zdrojů (predátory, parazity, formy létající, plovoucí a lezoucí; fauna-analog). Volba mezi přisedlostí a pohyblivostí je nejhlubší ekologickou dichotomií makroskopického života, neboť determinuje tělesný plán, přítomnost a stavbu nervové soustavy, smyslovou výbavu i behaviorální repertoár. Proto je klasifikačně nadřazena znakům chemickým i rozměrovým."
+   ]
+  },
+  "xeb_cls_g": {
+   "sec": "xen",
+   "title": "XEB-G — Superorganismy a distribuované",
+   "code": "XEB-G",
+   "okey": "SOFIE-RTB-SEB",
+   "lavo": 6,
+   "keys": [
+    "xeb-g",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Úlové a eusociální druhy, myceliální sítě, kolektivní struktury.",
+    "",
+    "{dim}[Placeholder — k doplnění.]{/}"
+   ]
+  },
+  "xeb_cls_h": {
+   "sec": "xen",
+   "title": "XEB-H — Syntetické / upravené",
+   "code": "XEB-H",
+   "okey": "MOSKVA-NN3-BHK",
+   "lavo": 4,
+   "keys": [
+    "xeb-h",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Biozbraně, syntetické patogeny, korporátní bioinženýrství, hybridy. Extrémně citlivé.",
+    "",
+    "XEB-H: formy definované antropogenním nebo cizím záměrem",
+    "XEB-H není vymezena grádem, nýbrž původem v cílené konstrukci: zahrnuje biologické zbraně, syntetické patogeny, produkty korporátního bioinženýrství,{chip1}",
+    {
+     "req": [
+      {
+       "lavo": 1
+      },
+      {
+       "dir": 2,
+       "section": "C"
+      }
+     ],
+     "label": "NÁZEV ÚSEKU",
+     "okey": "MESTO-KLIC",
+     "body": [
+      " xenobiologických technologií"
+     ]
+    },
+    "{chip1}a hybridní entity. Organizační složitost takové formy může odpovídat kterékoli příčce osy grádů a není rozhodující; rozhodující je, že forma nevznikla nesměrovaným výběrem, nýbrž záměrnou konstrukcí k účelu. Z toho plyne odlišná metodologie hodnocení: zatímco u evolučně vzniklé formy lze chování predikovat z ekologického kontextu a z adaptivní logiky, u formy konstruované je nutné rekonstruovat záměr tvůrce, jenž může být nepřátelský a nemusí být biologicky úsporný. Proto je XEB-H třídou s nejvyšší citlivostí a forma do ní vstupuje, jakmile je její umělý původ prokazatelně vysoce pravděpodobný, i kdyby ji organizační znaky řadily jinam."
+   ]
+  },
+  "xeb_cls_x": {
+   "sec": "xen",
+   "title": "XEB-X — Neklasifikovatelné / anomální",
+   "code": "XEB-X",
+   "okey": "BAKU-XKH-UF0",
+   "lavo": 5,
+   "keys": [
+    "xeb-x",
+    "trida"
+   ],
+   "group": "Hlavní třídy XEB",
+   "body": [
+    " Neuhlíkový život, krystalické replikátory, kvazi-biologické stroje.",
+    "",
+    "XEB-X: formy mimo platné vymezení živého",
+    "XEB-X je záměrně otevřená reziduální kategorie pro entity nezařaditelné do předchozích tříd: hypotetický neuhlíkový život, krystalické replikátory, kvazibiologické mechanismy a formy bez určitelné hranice mezi živým a neživým, respektive mezi organismem a strojem. Existence takové kategorie je metodologicky nezbytná, neboť historie poznání opakovaně ukazuje, že nálezy s nejvyšší vědeckou hodnotou se vymykají dosavadnímu pojmovému aparátu. Sem spadají i hypotézy život zcela nechemický, totiž organizované struktury v prachovém plazmatu nebo útvary vázané na hvězdnou hmotu, jež nelze hodnotit nástroji biochemie vůbec. XEB-X tedy nemá funkci sběrného koše, nýbrž explicitního přiznání hranice poznání: dokumentuje, že nález je reálný, a přitom přesahuje dosud definovaný klasifikační prostor."
+   ]
+  },
+  "xeb_bio_dna": {
+   "sec": "xen",
+   "title": "Biochemie DNA",
+   "code": "XEB/BIO/DNA",
+   "okey": "SOFIE-32G-KL0",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "dna"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " DNA/RNA + proteiny kompatibilní s pozemským modelem",
+    "",
+    "DNA: pozemský referenční modelKód DNA označuje formu shodnou se základním pozemským schématem, tedy nukleové kyseliny (DNA a RNA) jako nosič informace, proteiny jako stavební a katalytický aparát a standardní chiralitu, totiž levotočivé aminokyseliny a pravotočivé cukry. Slouží jako referenční základ, vůči němuž se ostatní kódy vymezují.Zařazení do DNA neimplikuje příbuznost s pozemským životem; vyjadřuje pouze shodu v základním informačním a stavebním schématu, k níž mohlo dojít nezávisle. Tato shoda má nicméně závažný praktický důsledek, neboť forma kompatibilní s pozemskou chemií je v zásadě schopna biochemické interakce s pozemským životem, ať už jako potrava, hostitel, patogen, nebo konkurent. Z bezpečnostního hlediska je proto kód DNA paradoxně méně cizí, ale o to interaktivnější, a tato interaktivnost zasluhuje pozornost bez ohledu na nízké hodnoty ostatních vrstev."
+   ]
+  },
+  "xeb_bio_dna_i": {
+   "sec": "xen",
+   "title": "Biochemie DNA-I",
+   "code": "XEB/BIO/DNA-I",
+   "okey": "BELEHRAD-0HG-4QF",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "dna-i"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " DNA/RNA analog s opačnou chiralitou",
+    "",
+    "Kód DNA-I označuje formu chemicky blízkou pozemskému modelu, avšak s obrácenou stereochemií, tedy s pravotočivými aminokyselinami a levotočivými cukry, případně s jinou nekompatibilní konfigurací. Literatura ji řadí mezi nejméně exotické alternativy, neboť taková biochemie je svou logikou takřka rovnocenná pozemské; liší se nikoli principem, nýbrž orientací molekul.Rozhodující vlastností je vzájemná neslučitelnost. Forma se zrcadlovou chiralitou nedokáže přímo metabolizovat pozemskou organickou hmotu a naopak, neboť enzymy a receptory jsou na konkrétní orientaci vázány. To mění podmínky kontaminace i dekontaminace, neboť část obvyklých biologických obran a naopak část obvyklých zranitelností zde nemusí platit. Do téhož kódu se vede i hraniční případ pozemsky podobné chemie s pozměněnou páteří nukleové kyseliny, například nahrazení fosforu arsenem; hypotéza arsenového života spojená s kmenem GFAJ-1, publikovaná roku 2010, byla po opakované kritice roku 2025 odvolána, a vede se proto jako vyvrácená, nikoli jako principiálně vyloučená."
+   ]
+  },
+  "xeb_bio_xna": {
+   "sec": "xen",
+   "title": "Biochemie XNA",
+   "code": "XEB/BIO/XNA",
+   "okey": "HANOJ-9MN-DJU",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "xna"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " jiný informační polymer podobný nukleovým kyselinám",
+    "",
+    "Kód XNA označuje formu, jejímž nosičem dědičnosti je jiný informační polymer na místě pozemské DNA či RNA, takzvané xeno-nukleové kyseliny. Náleží sem i systémy s rozšířenou bázovou abecedou, u nichž je laboratorně doloženo, že genetický kód může spočívat na více než čtyřech stavebních prvcích a tím nést vyšší informační hustotu než pozemský standard.XNA je nejpřímějším naplněním pojmu cizí dědičnost, neboť uchovává princip kódované, kopírovatelné informace, mění však její chemické provedení. Z toho plyne praktický důsledek pro analýzu: forma s vlastní, neznámou abecedou nemusí být čitelná standardními genetickými metodami, které předpokládají pozemské báze, a klasifikace proto vyžaduje delší dobu a specializovaný rozbor. Riziko nesprávně negativního výsledku, tedy přehlédnutí dědičné informace jen proto, že není psána známou abecedou, je u XNA vyšší než u DNA a DNA-I."
+   ]
+  },
+  "xeb_bio_nna": {
+   "sec": "xen",
+   "title": "Biochemie NNA",
+   "code": "XEB/BIO/NNA",
+   "okey": "PRAHA-5TI-8MH",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "nna"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " nenukleová informační chemie",
+    "",
+    "Kód NNA označuje formu, u níž dědičnost a stavba nestojí na nukleové ose vůbec. Oporu má v hypotézách alternativních proteinových světů, podle nichž by se kódovaná informace mohla nést na zcela jiném typu polymeru, například na proteinovém skeletu vystavěném kolem odlišného základního stavebního prvku, než jaký zvolil pozemský život. Takové formy by měly radikálně odlišný tělesný plán i způsob předávání informace.NNA je vrstvou s nejmenší pozemskou analogií, a proto u ní platí nejvyšší interpretační opatrnost. Standardní genetické a proteomické metody, které jsou laděny na pozemskou kombinaci nukleových kyselin a proteinů, na ni nemusí zabírat ani částečně. U nálezu vedeného jako NNA se proto předpokládá, že obvyklý analytický aparát selže, a postupuje se od základních fyzikálně-chemických charakteristik, nikoli od hledání známých biomolekul."
+   ]
+  },
+  "xeb_bio_pro": {
+   "sec": "xen",
+   "title": "Biochemie PRO",
+   "code": "XEB/BIO/PRO",
+   "okey": "RIGA-AVI-H0J",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "pro"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " proteinově/prionově dominantní replikace",
+    "",
+    "Kód PRO označuje formu, jejíž replikace je dominantně proteinová nebo prionová, tedy stojí na schopnosti bílkoviny vnutit svůj tvar jiné molekule a tím se šířit, případně na peptidovém systému jako primárním nosiči. Má oporu jednak v modelu přechodu od světa, kde informaci nesla RNA, ke světu, kde funkci převzaly proteiny, jednak v peptidových nukleových kyselinách jako možné rané genetické molekule.U tohoto kódu je nutné dávat pozor na úzkou hranici vůči třídě XEB-A. Prion je svou povahou bílkovinný replikátor bez vlastní buňky, takže forma s kódem PRO bude velmi často zároveň spadat do třídy acelulárních replikátorů. Nejde o rozpor, neboť třída a biochemie jsou různé osy, ale o překryv, který se musí vést explicitně. Doporučuje se proto u forem PRO uvádět třídní zařazení a biochemii současně a křížově je provázat, aby se prionová povaha neztratila ani v jednom z obou pohledů."
+   ]
+  },
+  "xeb_bio_lip": {
+   "sec": "xen",
+   "title": "Biochemie LIP",
+   "code": "XEB/BIO/LIP",
+   "okey": "HAVANA-9WW-920",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "lip"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " membránový/lipidový autoreplikační systém",
+    "",
+    "Kód LIP označuje chemii membrán a uzavřených oddílů přizpůsobenou nevodnému rozpouštědlu. Původní vymezení tohoto kódu jako samostatné informační či replikační vrstvy se ukázalo jako nepřesné, neboť lipidům podobné molekuly nevystupují v literatuře jako nosič dědičnosti, nýbrž ve dvou jiných rolích. První je membrána schopná držet pohromadě v prostředí, kde voda chybí; modelově jde o blánu fungující v kapalném metanu za velmi nízkých teplot. Druhou je navržená náhrada proteinů v nepolárním prostředí.Kód LIP proto nově od roku 2158 popisuje znak prostředí a tělesné organizace, totiž způsob, jakým forma odděluje vnitřek od vnějšku v nevodném rozpouštědle, a informační funkci ponechává ostatním kódům. V praxi se LIP často objeví spolu s jiným kódem, který nese dědičnost, a sám o sobě signalizuje především vazbu na chladné nebo nepolární prostředí, a tím i odlišné podmínky manipulace."
+   ]
+  },
+  "xeb_bio_min": {
+   "sec": "xen",
+   "title": "Biochemie MIN",
+   "code": "XEB/BIO/MIN",
+   "okey": "SOFIE-7DE-S85",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "min"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " minerální / krystalická biochemie",
+    "",
+    "Kód MIN označuje biochemii minerální, krystalickou nebo povrchově-katalytickou, tedy formy, u nichž roli organické chemie zčásti nebo zcela přebírají anorganické struktury. Kód je úmyslně široký a pokrývá tři okruhy, které literatura uvádí samostatně. Prvním jsou kovové oxidy a heteropolykyseliny schopné tvořit útvary podobné buňkám, včetně sfér s propustnou stěnou, jež selektivně propouští látky podle velikosti. Druhým je hypotéza, podle níž sehrály jíly a silikátové minerály úlohu při samém vzniku života tím, že na svých krystalových plochách organizovaly první soustavy. Třetím je roztavený silikát jako možné životní médium za vysokých teplot, tedy v podmínkách, kde by uhlíková chemie nepřežila.",
+    "Vzhledem k této šíři se u konkrétního nálezu vedeného jako MIN požaduje, aby popis upřesnil, o kterou z uvedených cest jde, neboť manipulace s krystalickým útvarem za pokojové teploty, s polyoxometalátovou sférou v roztoku a s formou vázanou na roztavený silikát se zásadně liší."
+   ]
+  },
+  "xeb_bio_sil": {
+   "sec": "xen",
+   "title": "Biochemie SIL",
+   "code": "XEB/BIO/SIL",
+   "okey": "HAVANA-WW9-ND6",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "sil"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " hypotetická křemíková biochemie",
+    "",
+    "Kód SIL označuje hypotetickou biochemii založenou na křemíku, případně na střídání křemíku a kyslíku. Křemík je uhlíku chemicky blízký, leží ve stejné skupině a je rovněž čtyřvazný, takže dokáže tvořit molekuly dostatečně velké na to, aby nesly informaci. Trpí však několika nevýhodami: jeho vazby jsou slabší, jeho přímé řetězce, totiž silany, se ve vodě rychle rozkládají, a většina pozemského křemíku je uzamčena v oxidu křemičitém a není tak k dispozici jako stavební surovina. Stabilnější jsou silikony, tedy řetězce střídající křemík a kyslík.",
+    "Z těchto vlastností plyne, kde křemíkovou formu očekávat. Křemíková chemie se pokládá za pravděpodobnější za nízkých teplot, kde slabší vazby vydrží, nebo v prostředí bohatém na kyselinu sírovou, kde jsou silikony stabilnější než odpovídající uhlíkové látky. Pozemský život křemík využívá jen okrajově, totiž v křemičitých schránkách některých mikroorganismů. U nálezu vedeného jako SIL se proto předpokládá vazba na chladné nebo kyselé prostředí a tomu se přizpůsobuje i očekávání ohledně jeho přežití mimo původní podmínky."
+   ]
+  },
+  "xeb_bio_b9": {
+   "sec": "xen",
+   "title": "Biochemie B9",
+   "code": "XEB/BIO/B9",
+   "okey": "LUANDA-XH1-0M5",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "b9"
+   ],
+   "group": "Biochemie",
+   "body": [
+    " biochemie neznámá",
+    "",
+    "Kód B9 označuje biochemii dosud neurčenou. Plní dvojí funkci. První je funkce sběrná, neboť do B9 se dočasně vede materiál, u něhož rozbor ještě nestanovil informační ani stavební základ. Druhou je funkce pojistná, neboť kód brání takzvanému uhlíkovému šovinismu, tedy nepodloženému předpokladu, že veškerý život musí kopírovat naše stanovéné kategorie; B9 ponechává otevřenou možnost, že nález stojí na principu, který soustava zatím nezná.",
+    "B9 není neutrální stav. Dlouhé setrvání nálezu v tomto kódu je signálem nedostatečných dat, nikoli vyřešené otázky, a jako takové se hlásí. Cílem je vždy převedení do některého určitého kódu na základě pozitivního rozboru; pokud k němu po přiměřené době nedojde, je to samo o sobě údaj o povaze nálezu nebo o omezeních našeho přístupu k němu, a do hodnocení se promítá."
+   ]
+  },
+  "xeb_met_pho": {
+   "sec": "xen",
+   "title": "Metabolismus PHO",
+   "code": "XEB/MET/PHO",
+   "okey": "RIGA-D8F-AOS",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "pho"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "PHO: fototrofie",
+    "Kód PHO označuje formu čerpající energii ze světla. Je to režim soběstačný v tom smyslu, že nezávisí na jiné živé hmotě, nýbrž na vnějším zdroji záření a na základních anorganických surovinách. Na Zemi je fototrofie základem většiny potravních soustav, neboť dodává energii, z níž pak žijí všechny ostatní režimy.",
+    "Z hlediska xenobiologie je třeba se vyvarovat dvou pozemských předsudků. Prvním je předpoklad, že fototrofie je nutně zelená; barva pigmentu závisí na spektru mateřské hvězdy, a u hvězd s jiným složením světla se očekávají pigmenty jiných barev, spíše do žluta a do červena než do modra. Druhým je předpoklad, že fototrofie znamená rostlinu; jde o energetický režim, který se může objevit i u jednobuněčných forem a v zásadě napříč třídami. U nálezu PHO je proto určující dostupnost a spektrum světla v jeho prostředí, nikoli jeho tvar či barva."
+   ]
+  },
+  "xeb_met_che": {
+   "sec": "xen",
+   "title": "Metabolismus CHE",
+   "code": "XEB/MET/CHE",
+   "okey": "LUANDA-O2P-GUL",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "che"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "CHE: chemotrofie",
+    "Kód CHE označuje formu čerpající energii z chemických gradientů, tedy z rozdílu chemického potenciálu mezi látkami v prostředí, typicky na rozhraní redukčních a oxidačních podmínek. Je rovněž soběstačný vůči jiné živé hmotě, neboť energii bere z neživého chemického nerovnovážného stavu, například v okolí podmořských vývěrů, v horninovém podloží nebo v atmosférických rozhraních.",
+    "Z astrobiologického hlediska je CHE mimořádně významný, neboť nevyžaduje světlo a umožňuje život v temnotě, pod povrchem a v hlubinách, tedy přesně v prostředích, která jsou na cizích tělesech rozšířená a stabilní. Chemotrofie je proto kandidátem na nejčastější soběstačný režim mimozemského života vůbec, zvláště u jednoduchých forem v podpovrchových biosférách. U nálezu CHE je určující, jaký konkrétní chemický gradient forma využívá, neboť to vymezuje jak její prostředí, tak látky, jejichž přítomnost nebo úbytek ji prozrazují."
+   ]
+  },
+  "xeb_met_het": {
+   "sec": "xen",
+   "title": "Metabolismus HET",
+   "code": "XEB/MET/HET",
+   "okey": "KYZYL-Q11-RBM",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "het"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "HET: heterotrofie",
+    "Kód HET označuje formu, která získává energii i stavební hmotu požíráním jiné organické hmoty, ať živé, nebo nedávno živé. Na rozdíl od fototrofie a chemotrofie není soběstačný, nýbrž závislý na existenci jiné produkce, z níž čerpá. V potravní soustavě stojí heterotrof na druhém a vyšším stupni, neboť spotřebovává to, co soběstačné režimy vyrobily.",
+    "Tento kód zahrnuje široké pásmo chování od pasoucích se a filtrujících forem až po aktivní predátory. Hranice vůči parazitismu je dána tím, zda forma svůj zdroj spotřebovává jednorázově a zvnějšku, což je heterotrofie, nebo zda dlouhodobě využívá živého hostitele zevnitř, což je již parazitismus. U nálezu HET je z bezpečnostního hlediska podstatné, na čem je závislý, neboť tato závislost je zároveň jeho omezením; forma odkázaná na určitý druh kořisti je vázána na jeho výskyt."
+   ]
+  },
+  "xeb_met_par": {
+   "sec": "xen",
+   "title": "Metabolismus PAR",
+   "code": "XEB/MET/PAR",
+   "okey": "HANOJ-FXW-MEO",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "par"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "PAR: parazitismus",
+    "Kód PAR označuje formu dlouhodobě využívající živého hostitele, na jehož úkor žije, aniž jej zpravidla okamžitě usmrcuje. Liší se od prosté heterotrofie trvalostí vztahu a od acelulárního replikátoru tím, že parazit je obvykle plnohodnotnou formou s vlastním metabolismem, byť zčásti odkázanou na hostitele.",
+    "Z bezpečnostního hlediska je PAR jedním z nejcitlivějších kódů této vrstvy, a to ze dvou důvodů. Prvním je úzká vazba na hostitele, která znamená, že forma může být přenášena, skryta nebo udržována v jiném organismu, a tím unikat přímé detekci. Druhým je adaptivní rafinovanost, neboť parazitické formy bývají vybaveny mechanismy potlačení obrany hostitele a maskování. Kombinace PAR s třídou XEB-H, tedy s umělým původem, nebo s vysokým stupněm hazardu zasluhuje zvýšenou pozornost, neboť právě parazitický režim je u biologických zbraní obvyklý."
+   ]
+  },
+  "xeb_met_sap": {
+   "sec": "xen",
+   "title": "Metabolismus SAP",
+   "code": "XEB/MET/SAP",
+   "okey": "BAKU-83H-4K8",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "sap"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "SAP: saprotrofie",
+    "Kód SAP označuje formu rozkládající mrtvou organickou hmotu. Od heterotrofie se liší tím, že nespotřebovává živé ani čerstvě usmrcené zdroje, nýbrž již odumřelý materiál, který chemicky rozkládá na jednodušší látky. V potravní soustavě plní úlohu rozkladače, který vrací hmotu zpět do oběhu.",
+    "Saprotrofie je z ekologického hlediska nenápadný, ale soustavotvorný režim, neboť bez rozkladu se hmota hromadí a koloběh se zastavuje; přítomnost saprotrofních forem proto svědčí o vyzrálé a uzavřené biosféře. Z bezpečnostního hlediska je u SAP podstatná schopnost rozkládat materiály, neboť forma uzpůsobená k rozkladu může napadat i materiály lidské, od organických tkání po některé technické látky, a její působení se může projevit spíše rozkladem prostředí než přímou agresí."
+   ]
+  },
+  "xeb_met_rad": {
+   "sec": "xen",
+   "title": "Metabolismus RAD",
+   "code": "XEB/MET/RAD",
+   "okey": "RIGA-V7F-Q07",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "rad"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "RAD: radiotrofie",
+    "Kód RAD označuje formu čerpající energii ze záření, tedy z ionizujícího nebo jiného vysokoenergetického záření, nikoli z viditelného světla, které spadá pod fototrofii. Je to zvláštní a vzácný režim, který předpokládá prostředí s vysokou úrovní záření, jež by pro většinu pozemského života bylo smrtelné.",
+    "Z hlediska xenobiologie je RAD důležitý právě svou vázaností na prostředí, jež považujeme za nehostinná, totiž okolí silných zdrojů záření, povrchy bez ochranné atmosféry nebo blízkost radioaktivních ložisek. Forma vedená jako RAD je proto zpravidla zároveň mimořádně odolná vůči záření, což má dvojí důsledek. Jednak je obtížně zničitelná obvyklými prostředky, jednak její přítomnost ukazuje na prostředí, v němž bychom život nečekali, a tím rozšiřuje okruh míst, jež je nutné pokládat za potenciálně osídlená."
+   ]
+  },
+  "xeb_met_mix": {
+   "sec": "xen",
+   "title": "Metabolismus MIX",
+   "code": "XEB/MET/MIX",
+   "okey": "HAVANA-9RZ-YF0",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "mix"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "MIX: mixotrofie",
+    "Kód MIX označuje formu kombinující více metabolických strategií, například fototrofii s heterotrofií nebo chemotrofii s parazitismem, ať současně, nebo podle okolností. Není to nedostatek určení, nýbrž pozitivní zjištění, že forma není odkázána na jediný zdroj.",
+    "Mixotrofie je z bezpečnostního hlediska nejnáročnější metabolický kód, a to právě pro svou pružnost. Forma schopná přepínat mezi režimy je méně omezena prostředím, hůře se vyhladovuje odepřením jediného zdroje a obtížněji se předpovídá, neboť její chování se mění podle podmínek. Mixotrofní režim také stírá jednoduché vazby, na nichž stojí detekce a omezení ostatních kódů; co platí pro čistého fototrofa nebo čistého parazita, nemusí pro mixotrofa platit. U nálezu MIX se proto požaduje výčet doložených strategií a podmínek, za nichž forma mezi nimi přechází."
+   ]
+  },
+  "xeb_met_unk": {
+   "sec": "xen",
+   "title": "Metabolismus UNK",
+   "code": "XEB/MET/UNK",
+   "okey": "HANOJ-KZ8-X8B",
+   "lavo": 6,
+   "keys": [
+    "metabolismus",
+    "unk"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "UNK: neurčený metabolismus",
+    "Kód UNK označuje metabolismus dosud neurčený. Vede se sem forma, u níž je doložena jako živá nebo aktivní, avšak rozbor zatím nestanovil, odkud čerpá energii a hmotu. Je to obdoba kódu B9 ve vrstvě biochemie, totiž poctivé přiznání chybějícího údaje, nikoli zvláštní typ metabolismu.",
+    "UNK není neutrální stav. Neznalost zdroje energie znamená, že nevíme, čím je forma omezena, čím ji lze vyhladovět ani co svým působením spotřebovává nebo mění, což jsou právě ty údaje, na nichž stojí omezení a dekontaminace. Dlouhé setrvání v UNK je proto signálem operačně významné mezery a hlásí se jako taková; cílem je vždy převedení do některého určitého kódu na základě pozorování toho, co forma spotřebovává a co po ní zbývá."
+   ]
+  },
+  "xeb_hz_0": {
+   "sec": "xen",
+   "title": "Hazardní třída HZ0 — bez potvrzeného rizika",
+   "code": "HZ0",
+   "okey": "PRAHA-V5K-ANH",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "hz0"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "HZ0: bez potvrzeného rizika",
+    "Stupeň HZ0 označuje formu, u níž nebylo zjištěno žádné biologické riziko. Není to tvrzení, že forma je neškodná, nýbrž že rozbor dosud žádné riziko nedoložil. Rozdíl je podstatný, neboť HZ0 se uděluje na základě provedeného vyšetření, nikoli na základě jeho absence; neprozkoumaná forma nepatří do HZ0, nýbrž do vyššího stupně podle zásady předběžné opatrnosti HZ2.",
+    {
+     "req": [],
+     "label": "OPERAČNÍ POSTUP · HZ0 · DIR-1/Sekce A",
+     "okey": "\"\"",
+     "body": [
+      "Operační postup (DIR-1/Sekce A). Stupeň HZ0 nezbavuje operativce ostražitosti. Ověř, zda jde o skutečné HZ0 podložené rozborem, nebo o neprozkoumanou formu chybně vedenou jako neškodnou; v druhém případě s ní zacházej podle skutečného stavu poznání, nikoli podle uděleného stupně. I u doloženého HZ0 zachovej standardní hygienu vzorku a řetězec předání, neboť stupeň se může se získáním dalších dat zvýšit. Změnu chování formy nebo prostředí, která neodpovídá udělenému HZ0, hlas neprodleně řídícímu důstojníkovi."
+     ]
+    }
+   ]
+  },
+  "xeb_hz_1": {
+   "sec": "xen",
+   "title": "Hazardní třída HZ1 — nízké lokální riziko",
+   "code": "HZ1",
+   "okey": "TBILISI-WGL-P5L",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "hz1"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "{hot}HZ1: nízké lokální riziko{/}",
+    "Stupeň HZ1 označuje formu s nízkým, místně omezeným rizikem, které nepřesahuje bezprostřední okolí a nemá schopnost šíření ani závažného účinku. Jde o riziko zvládnutelné běžnými prostředky a neohrožující prostředí jako celek.",
+    {
+     "req": [],
+     "label": "OPERAČNÍ POSTUP · HZ1 · DIR-1/Sekce A",
+     "okey": "\"cuus\"",
+     "body": [
+      "Operační postup (DIR-1/Sekce A). Udržuj základní ochranné prostředky a zamez přímému kontaktu. Riziko je z definice lokální, proto je tvým hlavním úkolem zabránit jeho rozšíření mimo místo nálezu, ať přenosem na výstroji, ve vzorku, nebo na vlastním těle. Před opuštěním lokality proveď standardní dekontaminaci. Vzorek převážej v uzavřeném obalu odpovídajícím stupni a předávej výhradně určenému příjemci proti záznamu."
+     ]
+    }
+   ]
+  },
+  "xeb_hz_2": {
+   "sec": "xen",
+   "title": "Hazardní třída HZ2 — patogenní / ekologicky problematické",
+   "code": "HZ2",
+   "okey": "LUANDA-QYZ-NZ2",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "hz2"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "{hot}HZ2: patogenní, toxické nebo ekologicky problematické{/}",
+    "Stupeň HZ2 označuje formu patogenní, toxickou nebo ekologicky problematickou, tedy schopnou způsobit onemocnění, otravu nebo narušení místního prostředí. Je to nejnižší stupeň, na němž forma představuje aktivní biologickou hrozbu pro člověka nebo pro prostředí, a je to zároveň výchozí zacházecí režim pro každou neklasifikovanou formu podle zásady předběžné opatrnosti.",
+    {
+     "req": [],
+     "label": "OPERAČNÍ POSTUP · HZ2 · DIR-1/Sekce A",
+     "okey": "\"cau\"",
+     "body": [
+      "Operační postup (DIR-1/Sekce A). Zacházej s formou jako s aktivní hrozbou. Používej úplné osobní ochranné prostředky včetně ochrany dýchacích cest a sliznic, vyluč jakýkoli přímý kontakt a omez dobu expozice na nezbytné minimum. Vzorek odebírej jen je-li to nařízeno a jen do těsně uzavřeného obalu; není-li odběr nařízen, formu neodnášej. Po výstupu z prostředí proveď úplnou dekontaminaci sebe i výstroje a nech ji ověřit. Při podezření na vlastní expozici se nevracej mezi ostatní, ohlas stav řídícímu důstojníkovi zabezpečeným kanálem a vyčkej pokynů; samostatné léčení ani zatajení expozice není přípustné."
+     ]
+    }
+   ]
+  },
+  "xeb_hz_3": {
+   "sec": "xen",
+   "title": "Hazardní třída HZ3 — karanténní, invazivní",
+   "code": "HZ3",
+   "okey": "RIGA-MR6-848",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "hz3"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "{hot}HZ3: karanténní riziko, invazivní nebo obtížně dekontaminovatelné{/}",
+    "Stupeň HZ3 označuje formu s karanténním rizikem, tedy invazivní, schopnou uchytit se a šířit v novém prostředí, nebo obtížně dekontaminovatelnou. Hrozba zde přesahuje místo a okamžik nálezu, neboť forma se může usadit, množit nebo přetrvávat navzdory běžné dekontaminaci.",
+    {
+     "req": [],
+     "label": "OPERAČNÍ POSTUP · HZ3 · DIR-1/Sekce A",
+     "okey": "\"toneniprdel\"",
+     "body": [
+      "Operační postup (DIR-1/Sekce A). Prioritou je zabránění rozšíření a zavlečení, nikoli odběr. Žádný materiál neopouští lokalitu bez výslovného nařízení a bez schváleného karanténního obalu; pochybuješ-li, neodnášej nic. Předpokládej, že běžná dekontaminace nemusí stačit, a postupuj podle nejpřísnějšího dostupného protokolu; dekontaminaci nech vždy nezávisle ověřit. Vyznač a pokud možno izoluj postižený prostor a zamez vstupu dalších osob. Veškerý pohyb osob a výstroje z lokality eviduj, neboť každá z nich je možným vektorem. Při jakémkoli podezření na únik nebo na nedostatečnou dekontaminaci to ohlas neprodleně a vyžaduj karanténní opatření i pro sebe."
+     ]
+    }
+   ]
+  },
+  "xeb_hz_4": {
+   "sec": "xen",
+   "title": "Hazardní třída HZ4 — smrtelné, vysoce infekční",
+   "code": "HZ4",
+   "okey": "MOSKVA-EKO-01G",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "hz4"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "HZ4: smrtelné, vysoce infekční nebo operačně nebezpečné",
+    "Stupeň HZ4 označuje formu smrtelnou, vysoce infekční nebo jinak operačně nebezpečnou, tedy schopnou usmrtit, rychle se šířit nebo zásadně ohrozit průběh operace a životy zúčastněných. Na tomto stupni přestává být forma rizikem, které lze zvládat běžnými prostředky, a stává se hrozbou vyžadující zvláštní opatření a krajní obezřetnost.",
+    {
+     "req": [],
+     "label": "OPERAČNÍ POSTUP · HZ4 · DIR-1/Sekce A",
+     "okey": "\"\"",
+     "body": [
+      "Operační postup (DIR-1/Sekce A). Výchozím postojem je, že přímý kontakt nebo expozice mohou být smrtelné a že forma se může nekontrolovaně šířit. Nepřibližuj se a nemanipuluj, není-li to výslovně nařízeno a stanoviště vybaveno odpovídajícími prostředky; improvizace je vyloučena. Odběr provádí jen pověřená osoba zvláštním postupem, nikdy ne z vlastního rozhodnutí a bez adekvátních prostředů. Při expozici, vlastní i cizí, předpokládej nákazu, izoluj sebe i postižené od ostatních a vyžádej okamžitou součinnost vedoucího důstojníka, či nejbližší vojenské autority Svazu; ochrana zbytku skupiny a zamezení šíření má přednost před záchranou jednotlivce, je-li nutné volit. Hlášení má nejvyšší přednost a vede výhradně zabezpečeným kanálem řídícímu důstojníkovi. Zvaž nutnost zničení formy na místě, je-li to v tvé pravomoci a je-li šíření bezprostřední, a tento krok bude vykonán i za cenu kolaterálních lidských a hmotných škod."
+     ]
+    }
+   ]
+  },
+  "xeb_hz_5": {
+   "sec": "xen",
+   "title": "Hazardní třída HZ5 — strategická / bioweapon úroveň",
+   "code": "HZ5",
+   "okey": "SOFIE-JKV-89R",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "hz5"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "{hot}HZ5: strategická a civilizační úroveň{/}",
+    "Stupeň HZ5 označuje formu se strategickým, civilizačním nebo zbraňovým potenciálem, tedy schopnou ohrozit nikoli jednotlivce nebo lokalitu, nýbrž celé osídlení, biosféru či stát. Sem patří formy s povahou biologické zbraně a formy, jejichž nekontrolované šíření by mělo nevratné následky v měřítku překračujícím jakoukoli jednotlivou operaci.",
+    {
+     "req": [],
+     "label": "OPERAČNÍ POSTUP · HZ5 · DIR-1/Sekce A",
+     "okey": "\"\"",
+     "body": [
+      "Operační postup (DIR-1/Sekce A). HZ5 přesahuje rámec běžného operačního rozhodování a od okamžiku důvodného podezření je věcí nejvyššího hlášení. Při podezření na HZ5 nepokračuj v žádné manipulaci, zajisti, aby se situace nezhoršila tvým přičiněním, a okamžitě uvědom řídícího důstojníka nejvyšší prioritou zabezpečeným kanálem; rozhodnutí o dalším postupu se přijímá na vyšší úrovni, neboť může mít mezinárodní a strategické důsledky. Až do pokynu předpokládej nejhorší možný scénář šíření a účinku a tomu podřiď veškeré jednání. Stejně závazné jako zamezení šíření je utajení; existence, povaha i poloha formy HZ5 jsou krajně citlivé a jejich únik může mít následky srovnatelné s následky samotné formy. Vlastní bezpečnost je v této situaci podřízena zabránění úniku formy i informace, nejde-li operační rozkaz výslovně proti tomu."
+     ]
+    }
+   ]
+  },
+  "exo_chem": {
+   "sec": "xen",
+   "title": "Země vs. exofauna — informační chemie",
+   "code": "XEN/EXO/CHEM",
+   "okey": "MOSKVA-38M-KPI",
+   "lavo": 6,
+   "keys": [
+    "exofauna",
+    "informační",
+    "chemie"
+   ],
+   "group": "Země a exofauna",
+   "body": [
+    "{jana}XEN /EXO / CHEM:{/} {hot}Země versus exofauna{/}{jana}, informační chemie{/}",
+    "",
+    "{dim}Srovnávací historicko-vědecký článek. Eviduje analytická skupina sekce x. Slouží jako pozemský základ k vrstvě biochemie (CHEM).{/}",
+    "",
+    "{hot}Dějinný základ{/}",
+    "{rule}──────────────────────────────────────────────{/}",
+    "Veškerá xenobiologie ÚAE stojí na poznatcích, které pozemská věda nashromáždila dávno před prvním mezihvězdným kontaktem. Základním z nich je takzvané ústřední dogma molekulární biologie. Poprvé je formuloval Francis Crick roku 1957 a publikoval roku 1958. Popisuje tok dědičné informace ve směru z DNA do RNA do proteinu a v původním Crickově znění obsahuje i tvrzení, že jakmile informace jednou přejde do bílkoviny, nemůže se z ní vrátit zpět do nukleové kyseliny. Toto pravidlo se ukázalo jako mimořádně robustní a podřizují se mu, až na několik výjimek, všechny biologické buňky.Pro obor je rozhodující druhý historický poznatek, totiž univerzálnost kódu. S několika výjimkami užívají prakticky všechny pozemské druhy tentýž genetický kód, což je silným důkazem, že veškerý pozemský život sdílí společný původ. Pozemská biosféra je tedy z hlediska informační chemie jednolitá: jedna chemická abeceda, jeden kód, jedna chiralita, vše zděděné po jediném společném předku.",
+    "{hot}Co z toho plyne pro klasifikaci{/}",
+    "Tato historická jednolitost je důvodem, proč pozemský život vyčerpává v podstatě jediný z kódů naší vrstvy biochemie, totiž DNA. Zbývající kódy, tedy DNA-I, XNA, NNA a PRO, označují prostor, který Země nikdy neobsadila a který se stal předmětem klasifikace teprve s mimozemskými nálezy. Pozemská věda tento prostor tušila jen v podobě výjimek a laboratorních úvah, nikoli jako žijící formy.",
+    "{rule}──────────────────────────────────────────────{/}",
+    "Nejpoučnější výjimkou jsou priony, tedy infekční proteiny, které se replikují bez mezistupně DNA nebo RNA. V dějinách oboru sehrály dvojí roli. Jednak prokázaly, že čistě bílkovinná replikace je vůbec možná, a tím předznamenaly náš kód PRO. Jednak zůstaly patologickou výjimkou uvnitř jinak nukleové biosféry, nikoli samostatným způsobem života, což je přesně ten důvod, proč třídu acelulárních replikátorů (XEB-A) a biochemii PRO vedeme jako úzce provázané, avšak oddělené osy.Praktický závěr pro analytika roku 2175 zní takto. Setká-li se s formou kódu DNA, má před sebou chemii v zásadě pozemského typu, se všemi důsledky pro možnou interakci s pozemským životem. Setká-li se s kterýmkoli jiným kódem, ocitá se mimo veškerou pozemskou zkušenost a nesmí na nález přenášet očekávání zděděná z jednolité pozemské biosféry. Dějiny pozemské biologie jsou tu užitečné právě jako vymezení toho, co je důvěrně známé, a tím i toho, kde známé končí."
+   ]
+  },
+  "exo_metab": {
+   "sec": "xen",
+   "title": "Země vs. exofauna — metabolismus",
+   "code": "XEN/EXO/METAB",
+   "okey": "MOSKVA-61A-M9S",
+   "lavo": 6,
+   "keys": [
+    "země",
+    "metabolismus"
+   ],
+   "group": "Země a exofauna",
+   "body": [
+    "{hot}XEN/EXO/METAB: Země versus exofauna, metabolismus{/}",
+    "{dim}Srovnávací historicko-vědecký článek. Eviduje analytická skupina sekce X. Slouží jako pozemský základ k vrstvě metabolismu (XEB-3){/}.",
+    "{hot}Dějinný základ{/}",
+    "{rule}──────────────────────────────────────────────{/}",
+    "U metabolismu je poměr Země a exofauny obrácený než u informační chemie. Zatímco dědičnost je na Zemi jednolitá, způsoby získávání energie a hmoty jsou bohatě rozvinuté a pozemská věda pro ně vypracovala soustavu, kterou naše vrstva metabolismu přímo přejímá. Východiskem jsou dvě nezávislé otázky. Aby organismus žil a rostl, potřebuje dvě věci, totiž zdroj energie a zdroj uhlíku pro stavbu těla.",
+    "Podle zdroje energie rozlišila pozemská biologie fototrofy a chemotrofy. Hlavní rozdíl mezi nimi je v tom, že fototrofové získávají energii ze světla, kdežto chemotrofové oxidují chemické látky jako svůj zdroj energie. Podle zdroje uhlíku pak autotrofy a heterotrofy. Heterotrofové, tedy všechna zvířata, téměř všechny houby a většina bakterií a prvoků, závisejí na autotrofech jakožto primárních producentech, pokud jde o suroviny a palivo. Obě osy se kombinují volně, takže organismus může být současně určen tím, odkud bere energii, i tím, odkud bere uhlík.",
+    "{hot}Co z toho plyne pro klasifikaci{/}",
+    "",
+    "Na rozdíl od informační chemie má Země většinu kódů naší metabolické vrstvy reálně obsazenou, a poskytuje tak pro každý z nich živý dějinný příklad. Fototrofii (PHO) zastupují rostliny a sinice, chemotrofii (CHE) bakterie temných a hlubinných prostředí, heterotrofii (HET) celá živočišná říše, parazitismus (PAR) a saprotrofní rozklad (SAP) bezpočet druhů napříč říšemi. Pozemská věda znala i smíšenou strategii, kterou vedeme jako MIX; některé řasy žijí ve světle jako fotoautotrofové, ale ve tmě přecházejí na heterotrofní výživu organickými látkami.",
+    "{rule}──────────────────────────────────────────────{/}",
+    "Z toho plyne pro analytika roku 2175 závěr opačný než u biochemie. V metabolismu se exofauna od Země neliší principem, nýbrž nosnou chemií. Tytéž režimy, které Země provozuje na jediném uhlíkovo-vodním základu, mohou u cizích forem stát na chemiích zcela jiných, a mohou se proto pojit s prostředími, jež by pozemský život nikdy neuživil. Pozemské příklady jsou tu užitečné jako ověřený slovník chování; co znamená být fototrof nebo parazit, víme z pozemské zkušenosti dokonale. Neznámou zůstává jen to, na jaké chemii a v jakém prostředí tentýž režim u cizí formy poběží, což je přesně důvod, proč metabolismus vedeme jako osu nezávislou na biochemii."
+   ]
+  },
+  "exo_taxon": {
+   "sec": "xen",
+   "title": "Země vs. exofauna — pojem druhu",
+   "code": "XEN/EXO/TAXON",
+   "okey": "MOSKVA-VH5-6B2",
+   "lavo": 6,
+   "keys": [
+    "exofauna"
+   ],
+   "group": "Země a exofauna",
+   "body": [
+    "{hot}XEN/EXO/TAXON: Země versus exofauna, pojem druhu{/}",
+    "Srovnávací historicko-vědecký spis. Eviduje analytická skupina sekce X, DIR 1. Odůvodňuje zavedení operačního taxonu (XOT) dle §7.3 předpisu ÚAE.",
+    "{hot}Dějinný základ{/}",
+    "{rule}──────────────────────────────────────────────{/}",
+    "Otázka, co je to druh, provází pozemskou biologii od jejích počátků a do dějin oboru patří jako jeden z jeho nejtrvalejších sporů. Nejrozšířenější odpověď podal Ernst Mayr roku 1942 v podobě takzvaného biologického druhového konceptu. Definuje druh jako skupiny skutečně nebo potenciálně se křížících přírodních populací, které jsou reprodukčně izolované od jiných takových skupin. Rozhodujícím kritériem zde nejsou znaky ani podobnost, nýbrž tok genů. Populace se pokládají za odlišné druhy tehdy, když nějaká bariéra brání toku genů mezi nimi.",
+    "Tento koncept měl už v pozemské biologii dobře známé meze, a právě ty jsou pro nás cenné. Naráží na potíže, neboť kůň a osel se mohou pářit a zplodit mezka, ten je však neplodný; některé druhy se navíc rozmnožují nepohlavně nebo se v přírodě kříží, takže koncept nelze uplatnit univerzálně. Spornou byla i samotná Mayrova formulace, neboť jeho užití slova potenciálně bylo předmětem debaty a některé výklady z definice vylučují neobvyklé nebo umělé případy.",
+    "",
+    "{hot}Co z toho plyne pro klasifikaci{/}",
+    "",
+    "Pozemský pojem druhu spočívá na dvou oporách, totiž na společném rodokmenu a na možnosti křížení. Obě tyto opory u mimozemského života mizí. Mezi dvěma nepříbuznými cizími formami nelze měřit reprodukční izolaci, protože se nemají s čím křížit, a nelze je zařadit do jednoho stromu života, protože žádný společný strom nesdílejí. Pozemská zkušenost nás tu varuje předem; jestliže koncept selhával už na pozemských hraničních případech, jako jsou mezci, kruhové druhy či nepohlavní organismy, tím spíše selže tváří v tvář životu zcela cizího původu.",
+    "{rule}──────────────────────────────────────────────{/}",
+    "Proto naše soustava pojem druhu u xenobiologických entit vědomě opouští a nahrazuje jej operačním taxonem (XOT) podle §7.3 předpisu. Daná forma se vede jako samostatně evidovaná jednotka se statusem provizorním, dokud vědecká komise nerozhodne jinak. Není to ústup od vědeckosti, nýbrž její důsledek; dějiny pozemské biologie ukázaly, na čem pojem druhu stojí, a tím i to, že tyto základy mimo Zemi chybějí. Operační taxon je tedy poctivou odpovědí na otázku, kterou už pozemská věda položila a nedokázala obecně vyřešit ani ve vlastním, jednolitém stromě života."
+   ]
+  },
+  "hazard": {
+   "sec": "xen",
+   "title": "PROTOKOL XENO-RIZIKA",
+   "okey": "KYZYL-H9J-KLP",
+   "lavo": 6,
+   "keys": [
+    "protokol",
+    "xeno-riziko",
+    "karantena"
+   ],
+   "group": "Protokoly a karanténa",
+   "body": [
+    " Trojí karanténa; žádný kontakt bez schválení Direktorátu 2 (DIR-2).",
+    " Hlášení podezřelého materiálu okamžitě, nadřízeně."
+   ]
+  },
+  "xx121": {
+   "sec": "xen",
+   "title": "ORGANISMUS XX121",
+   "code": "XEB-F/B9/PAR/HZ5/2122-001",
+   "okey": "BELEHRAD-K11-SE2",
+   "lavo": 2,
+   "keys": [
+    "xx121",
+    "xx-121",
+    "organismus xx121",
+    "xeb-f",
+    "xenomorf"
+   ],
+   "group": "Evidované organismy",
+   "body": [
+    "{hot}KLASIFIKACE XEB: XEB-F/B9/PAR/HZ5/2122-001{/}",
+    "{dim}Třída XEB-F (mnohobuněčný motilní) · biochemie B9 · metabolismus PAR · hazard HZ5 (strategická / bioweapon){/}",
+    "{dim}Descriptor: xenomorf XX121 (klasifikace Weyland-Yutani) · status: confirmed · containment: bioweapon-grade · datum 2122{/}",
+    "{dim}────────────────────{/}",
+    "{alert}▌ PŘÍSNĚ TAJNÉ — xenobiologická hrozba ▐{/}",
+    " Endoparazitoidní druh s rychlým vývojovým cyklem.",
+    " Predátor s extrémní agresivitou; tělní kyselina.",
+    " Korporace usilují o získání vzorků (WY, Seegson).",
+    "{dim}Doktrína ISB: containment, nikoli akvizice.{/}"
+   ]
+  },
+  "h301bio": {
+   "sec": "xen",
+   "title": "H-301 — BIOLOGICKÝ MATERIÁL",
+   "code": "XEB-B/MIN/CHE/HZ2/2174-001",
+   "okey": "HANOJ-LPM-S28",
+   "lavo": 2,
+   "keys": [
+    "h-301",
+    "h301",
+    "biologicky material",
+    "xeb-b"
+   ],
+   "group": "Evidované organismy",
+   "body": [
+    "{hot}KLASIFIKACE XEB: XEB-B/MIN/CHE/HZ2/2174-001{/}",
+    "{dim}Třída XEB-B (jednoduché jednobuněčné) · biochemie MIN · metabolismus CHE · hazard HZ2{/}",
+    "{dim}Descriptor: H-301 biologický materiál · status: provisional · containment: quarantine-grade · datum 2174{/}",
+    "{dim}────────────────────{/}",
+    "{alert}▌ PŘÍSNĚ TAJNÉ ▐{/}",
+    " Containment technologie; provoz bez lidského personálu.",
+    " Předpoklad: vzorky s korporátní (WY/SNSS) provázaností.",
+    "{dim}Vazba na operaci proti objektu H-301.{/}"
+   ]
+  },
+  "xeb_bio_info": {
+   "sec": "xen",
+   "title": "Biochemie",
+   "code": "XEN/BIO/INF",
+   "okey": "RIGA-MR6-849",
+   "lavo": 6,
+   "keys": [
+    "biochemie",
+    "bio"
+   ],
+   "group": "Biochemie",
+   "body": [
+    "{hot}XEN / BIO: Vrstva biochemie{/}",
+    "{dim}Rozšířený odborný komentář dle §7.2 předpisu ÚAE, vrstva biochemie. Eviduje analytická skupina DIR 1, sekce X. {/}",
+    "",
+    "Biochemie je druhou ze čtyř vrstev plného kódu a odpovídá na otázku, z čeho je forma vystavěna, tedy na jakém chemickém principu stojí její dědičnost a tělo. Je nezávislá na třídě XEB, která popisuje úroveň organizace, i na metabolismu, který popisuje způsob získávání energie. Tuto nezávislost je nutné držet, neboť tatáž chemie se může objevit napříč grády a tentýž grádus může být postaven z různé chemie.",
+    "Vrstva je vystavěna podle jediného principu, totiž podle nosné chemie informace a stavby, nikoli podle prostředí, v němž forma žije. Toto rozlišení je podstatné a je zároveň hlavní mezí soustavy. Rozpouštědlo, v němž biochemie probíhá, totiž voda, amoniak, uhlovodíky, fluorovodík, sulfan či kyselina sírová, určuje teplotní a tlakové podmínky a tím i způsob manipulace a dekontaminace, vrstva biochemie je však nezachycuje. Analytik proto rozpouštědlo a prostředí uvádí v popisu nálezu zvlášť, dokud nebude případně zavedena samostatná pod-osa.",
+    "Pořadí kódů přibližně sleduje vzdálenost od pozemského modelu, od plné shody (DNA) přes nukleové a nenukleové alternativy až k chemii zcela neurčené (B9). Toto pořadí je orientační pomůckou, nikoli stupnicí rizika; nebezpečnost popisuje výhradně vrstva hazardu.",
+    "",
+    "Vrstva biochemie se vede nezávisle na ostatních vrstvách a kombinuje se s nimi volně. Pořadí kódů od DNA po B9 vyjadřuje rostoucí vzdálenost od pozemského modelu, nikoli rostoucí riziko. U forem kompatibilních s pozemskou chemií, totiž DNA a zčásti DNA-I, je nutné věnovat pozornost možnosti přímé biologické interakce s pozemským životem. U forem s cizí nebo neznámou dědičností, totiž XNA, NNA a B9, je naopak hlavním rizikem selhání standardní analýzy a z něj plynoucí nesprávně negativní závěr. Kódy LIP a SIL nesou silnou informaci o prostředí, a tím o podmínkách manipulace. Rozpouštědlo a vnější podmínky se až do případného zavedení samostatné pod-osy uvádějí v popisu nálezu zvlášť."
+   ]
+  },
+  "xeb_met_info": {
+   "sec": "xen",
+   "title": "Metabolismus",
+   "code": "XEN/MET/INF",
+   "okey": "RIGA-M46-249",
+   "lavo": 6,
+   "keys": [
+    "metabolismus"
+   ],
+   "group": "Metabolismus",
+   "body": [
+    "{hot}XEN / MET: Vrstva metabolismu{/}",
+    "Rozšířený odborný komentář dle §7.2 předpisu ÚAE, vrstva metabolismu. Eviduje analytická skupina sekce x, DIR 1; klasifikaci stanovuje analytik, archiv ji průběžně eviduje.",
+    "",
+    "Metabolismus je třetí ze čtyř vrstev plného kódu deisgnace a odpovídá na otázku, odkud forma čerpá energii a uhlík, tedy z čeho žije. Je nezávislá na třídě XEB, která popisuje úroveň organizace, i na biochemii, která popisuje stavební a informační základ. Tutéž třídu i tutéž chemii lze živit různým způsobem a tentýž metabolicky režim lze nalézt napříč grády i biochemiemi.",
+    "Vrstva třídí podle zdroje energie a způsobu jeho získávání, nikoli podle prostředí. Je nutné držet rozdíl mezi dvěma otázkami, které se v běžné řeči slévají. První je, odkud forma bere energii, totiž ze světla, z chemických gradientů, z požírání jiné hmoty nebo ze záření. Druhá je, odkud bere uhlík či jiný stavební prvek, totiž zda si jej váže ze základních anorganických zdrojů, nebo přejímá z hotové organické hmoty. Kódy této vrstvy v praxi mísí obojí, protože pro bezpečnostní účely je rozhodující výsledné chování formy, tedy co spotřebovává a čím je tedy omezena nebo naopak nebezpečná. Tam, kde je rozlišení podstatné, je analytik povinen je v popisu rozvést.",
+    "Pořadí kódů přibližně sleduje rostoucí závislost na jiné živé nebo mrtvé hmotě, od soběstačné výroby z neživých zdrojů (PHO, CHE) přes požírání a parazitismus (HET, PAR) a rozklad (SAP) ke zvláštním a smíšeným režimům (RAD, MIX) a k režimu neurčenému (UNK). Toto pořadí je orientační pomůckou, nikoli stupnicí rizika; nebezpečnost popisuje výhradně vrstva hazardu.",
+    "",
+    "Vrstva metabolismu se vede nezávisle na ostatních vrstvách a kombinuje se s nimi volně. Pořadí kódů od PHO po UNK vyjadřuje rostoucí závislost na jiné hmotě, nikoli rostoucí riziko. Soběstačné režimy, totiž PHO a CHE, jsou vázány na vnější neživý zdroj a jejich detekce vychází z dostupnosti tohoto zdroje. Závislé režimy, totiž HET, PAR a SAP, jsou vázány na existenci jiné hmoty, a jejich omezením je právě tato závislost. Zvláštní režim RAD ukazuje na prostředí s vysokou úrovní záření a na vysokou odolnost formy. Smíšený režim MIX a neurčený režim UNK jsou z hlediska omezení a předvídatelnosti nejnáročnější, neboť stírají jednoduché vazby, na nichž ostatní kódy stojí. Tam, kde je rozdíl mezi zdrojem energie a zdrojem stavební hmoty podstatný, jej analytik v popisu rozvádí."
+   ]
+  },
+  "xeb_hz": {
+   "sec": "xen",
+   "title": "Hazardní třídy a protokol",
+   "code": "XEN/HZ/INF",
+   "okey": "RIGA-M46-249",
+   "lavo": 6,
+   "keys": [
+    "hazard",
+    "bio-hazard"
+   ],
+   "group": "Hazardní třídy",
+   "body": [
+    "{hot}XEN  /HZ / INf: Vrstva hazardu{/}",
+    "Rozšířený odborný komentář dle §7.2 předpisu ÚAE, vrstva hazardu. Veřejnou část eviduje analytická skupina sekce X a sekce R DIR 1; operační postupy vede DIR-1/Sekce A. ",
+    "",
+    "",
+    "Hazard je čtvrtá ze čtyř vrstev plného kódu a vyjadřuje míru rizika, které forma představuje. Stupnice má šest stupňů, HZ0 až HZ5, kde vyšší číslo znamená vyšší nebezpečnost. Vrstva je nezávislá na třídě, biochemii i metabolismu; organizačně prostá forma může nést nejvyšší stupeň hazardu a naopak.",
+    "Stupeň hazardu se přiděluje podle nejvyššího doloženého nebo důvodně předpokládaného rizika, nikoli podle rizika obvyklého či průměrného. Při nejistotě mezi dvěma stupni se volí vyšší, a to až do doby, než rozbor nižší stupeň pozitivně doloží. Tato zásada předběžné opatrnosti je u vrstvy hazardu závazná, neboť chybné podcenění má v této vrstvě nesouměřitelně horší následky než chybné nadhodnocení. Hazard hodnotí riziko biologické a ekologické, tedy co forma dokáže způsobit; nehodnotí pravděpodobnost setkání ani strategický význam, které se vedou jinde.",
+    "",
+    "Souhrn a zásady vedení",
+    "Vrstva hazardu se vede nezávisle na ostatních vrstvách a přiděluje se podle nejvyššího doloženého nebo důvodně předpokládaného rizika. Stupně HZ0 a HZ1 představují riziko žádné nebo nízké a místní. Stupeň HZ2 je prvním stupněm aktivní hrozby a zároveň výchozím režimem pro každou neklasifikovanou formu. Stupně HZ3 a HZ4 znamenají hrozbu přesahující místo a okamžik nálezu, ať schopností uchytit se a přetrvat, nebo schopností usmrtit a rychle se šířit. Stupeň HZ5 znamená hrozbu strategickou a civilizační. Při nejistotě mezi stupni se vždy volí vyšší. Veřejná část tohoto článku popisuje riziko vědecky; operační postupy ke každému stupni jsou vyhrazeny operačnímu okruhu a vedou se v úsecích pro DIR-1/Sekce A."
+   ]
+  },
+  "x001": {
+   "code": "XEB-E/MIN/CHE/HZ1/2087-001",
+   "lavo": 6,
+   "group": "Evidované organismy",
+   "title": "X-001 — USAZENINOVÝ LIŠEJNÍK",
+   "keys": [
+    "x-001",
+    "x001",
+    "taxon x-001",
+    "xeb-e",
+    "usazeninovy lisejnik",
+    "lisejnik",
+    "van maanen"
+   ],
+   "body": [
+    "{hot}KLASIFIKACE XEB: XEB-E/MIN/CHE/HZ1/2087-001{/}",
+    "{dim}Třída XEB-E (mnohobuněčný sessilní) · biochemie MIN · metabolismus CHE · hazard HZ1{/}",
+    "{dim}Taxon X-001 · soustava Van Maanenova hvězda · Svaz · status: provisional · datum 2087{/}",
+    "{dim}────────────────────{/}",
+    "{jana}PROFIL ORGANISMU{/}",
+    " {dim}Třída{/}         Mnohobuněčný sessilní, přisedlý povrchový povlak.",
+    " {dim}Biochemie{/}     Minerální, krystalická, povrchově katalytická.",
+    " {dim}Metabolismus{/}  Chemotrofní, z chemických gradientů podloží.",
+    " {dim}Hazard{/}        HZ1 — nízké lokální riziko, bez šíření.",
+    " {dim}Stavba{/}        Plochý kôrovitý plát, krystalická textura, bez orgánů.",
+    " {dim}Rozměry{/}       Průměr do 30 cm, tloušťka 2–5 mm.",
+    " {dim}Pohyb{/}         Sessilní, růst řádově mm za rok.",
+    " {dim}Prostředí{/}     Chladný minerální povrch měsíce bílého trpaslíka.",
+    " {dim}Strava{/}        Minerální ionty z podloží, pomalá katalýza.",
+    " {dim}Délka života{/}  Odhad desítky let, velmi pomalý růst.",
+    " {dim}Rozmnožování{/}  Fragmentací plátu, pasivní uchycení úlomků.",
+    " {dim}Smysly{/}        Žádné doložené, bez reakce na podněty.",
+    " {dim}Reakce{/}        Inertní, neúhybný, bez obrany.",
+    " {dim}Detekce{/}       Vizuálně jako lesklý povlak, odběrem podloží.",
+    " {dim}Zacházení{/}     Základní hygiena vzorku, běžná dekontaminace.",
+    "{dim}────────────────────{/}",
+    "{jana}POPIS{/}",
+    " Usazeninový lišejník tvoří tenké lesklé pláty na holém",
+    " minerálním povrchu. Roste nesmírně pomalu z chemických",
+    " gradientů v kameni a nevykazuje žádnou pohyblivost ani",
+    " reakci. Je neškodný a vázaný na své chladné podloží.",
+    " Historicky jde o první oficiálně uznaný nález Svazu z roku 2087.",
+    "{dim}────────────────────{/}",
+    "{jana}SOUVISEJÍCÍ{/}",
+    "  [{opt}XEB-E{/}] {dim}třída — mnohobuněčné sessilní{/}",
+    "  [{opt}XEB/BIO/MIN{/}] {dim}biochemie — minerální / krystalická{/}",
+    "  [{opt}XEB/MET/CHE{/}] {dim}metabolismus — chemotrofní{/}",
+    "  [{opt}HZ1{/}] {dim}hazard — nízké lokální riziko{/}",
+    "  [{opt}XEB{/}] {dim}systém klasifikace XEB{/}"
+   ],
+   "sec": "xen",
+   "okey": "OSLO-T4K-N9R"
+  }
+ }
+}

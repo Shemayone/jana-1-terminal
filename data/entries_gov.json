@@ -1,0 +1,48 @@
+{
+ "entries": {
+  "minrozvoj": {
+   "sec": "gov",
+   "title": "Ministerstvo rozvoje — přehled",
+   "lavo": 6,
+   "keys": [
+    "ministerstvo rozvoje",
+    "rozvoj"
+   ],
+   "group": "Ministerstvo rozvoje",
+   "okey": "PHENJAN-015-YWU"
+  },
+  "terraform": {
+   "sec": "gov",
+   "title": "Program terraformace",
+   "lavo": 6,
+   "keys": [
+    "terraformace",
+    "terraforming"
+   ],
+   "group": "Ministerstvo rozvoje",
+   "okey": "BELEHRAD-QSH-A3V"
+  },
+  "minobrany": {
+   "sec": "gov",
+   "title": "Ministerstvo obrany — přehled",
+   "lavo": 5,
+   "keys": [
+    "ministerstvo obrany",
+    "obrana"
+   ],
+   "group": "Ministerstvo obrany",
+   "okey": "BAKU-IJO-9WG"
+  },
+  "minvnitra": {
+   "sec": "gov",
+   "title": "Ministerstvo vnitra — přehled",
+   "lavo": 5,
+   "keys": [
+    "ministerstvo vnitra",
+    "vnitro"
+   ],
+   "group": "Ministerstvo vnitra",
+   "okey": "NORILSK-3PS-KC8"
+  }
+ }
+}
